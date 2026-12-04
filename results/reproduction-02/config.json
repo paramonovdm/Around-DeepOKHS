@@ -1,0 +1,27 @@
+{
+  "run": "reproduction-02",
+  "systems": [
+    "linear",
+    "logistic",
+    "lotka"
+  ],
+  "seeds": [
+    11,
+    23,
+    37
+  ],
+  "epochs": 80,
+  "report": 5,
+  "train": 48,
+  "val": 16,
+  "test": 24,
+  "order": 12,
+  "ends": 16,
+  "latent": 6,
+  "width": 24,
+  "batch": 16,
+  "refit_w": true,
+  "lr": 0.002,
+  "q": 0.8,
+  "device": "cpu"
+}

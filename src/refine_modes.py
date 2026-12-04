@@ -5,18 +5,13 @@ import json
 from pathlib import Path
 import numpy as np
 import torch
-from pymittagleffler import mittag_leffler
+from operators import modal_transfer
 from calibrate import CASES, SEEDS, Q, ROOT, prepare, raw_features, mse, predict, trajectories, source
 from run import Model
 
 
 def evolution(matrix,t):
-    eig,vec = np.linalg.eig(matrix)
-    factors = mittag_leffler(t[:,None]**Q*eig,Q,1)
-    values = np.einsum('ij,tj,jk->tik',vec,factors,np.linalg.inv(vec))
-    if not np.isfinite(values).all() or np.max(abs(values.imag))>1e-5*max(1.,np.max(abs(values))):
-        raise ArithmeticError('Invalid modal evolution')
-    return values.real
+    return modal_transfer(matrix, np.eye(len(matrix)), t, Q)
 
 
 def fit_amplitude(evolution, readout, targets, prior, strength):

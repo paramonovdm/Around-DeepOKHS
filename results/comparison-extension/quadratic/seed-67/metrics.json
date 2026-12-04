@@ -1,0 +1,18 @@
+{
+  "system": "quadratic",
+  "seed": 67,
+  "best_epoch": 80,
+  "validation_mse": 0.0069597237193504986,
+  "mse": {
+    "Kernel DMD": 0.0008809056505947643,
+    "OKHS": 0.0009938475907908355,
+    "Deep OKHS": 0.008688258387155251
+  },
+  "paper": {
+    "Kernel DMD": 1.8051,
+    "OKHS": 2.5739e-05,
+    "Deep OKHS": 4.0301e-06
+  },
+  "reference_refinement_max_abs": 1.7985756486926796e-05,
+  "elapsed_s": 10.086321342001611
+}

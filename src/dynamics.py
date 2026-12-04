@@ -40,9 +40,19 @@ def field(name, x):
 
 
 def trajectories(name, initial, times, q, refine):
+    times = np.asarray(times, dtype=float)
+    if (times.ndim != 1 or times.size < 2 or not np.isfinite(times).all()
+            or times[0] != 0 or not np.all(np.diff(times) > 0)):
+        raise ValueError("Expected increasing times starting at zero")
+    if not 0 < q <= 1:
+        raise ValueError("Expected 0 < q <= 1")
     if name == "linear":
         response = mittag_leffler(-2 * times**q, q, 1).real
         return initial[:, None, :] * response[None, :, None]
+    if not isinstance(refine, (int, np.integer)) or refine < 1:
+        raise ValueError("refine must be a positive integer")
+    if not np.allclose(np.diff(times), times[-1] / (len(times)-1), rtol=1e-9, atol=0):
+        raise ValueError("Fractional Adams solver requires a uniform observation grid")
     # Fractional Adams predictor-corrector in product-integration form.
     steps = (len(times)-1)*refine
     h = times[-1]/steps

@@ -1,0 +1,118 @@
+run,system,seed,method,test_mse,paper_mse
+reproduction-01,linear,11,Kernel DMD,0.00011120729305022368,0.74246
+reproduction-01,linear,11,OKHS,7.710085333172642e+220,9.3567e-08
+reproduction-01,linear,11,Deep OKHS,1.7329286686195888e-09,7.6991e-08
+reproduction-01,linear,23,Kernel DMD,0.0005610753789186382,0.74246
+reproduction-01,linear,23,OKHS,1.1326786227156598e+190,9.3567e-08
+reproduction-01,linear,23,Deep OKHS,1.2586254742335489e-08,7.6991e-08
+reproduction-01,linear,37,Kernel DMD,0.0003807601754830572,0.74246
+reproduction-01,linear,37,OKHS,1.934734307337365e+196,9.3567e-08
+reproduction-01,linear,37,Deep OKHS,7.976901856883822e-09,7.6991e-08
+reproduction-01,logistic,11,Kernel DMD,0.005049186988494928,3.2412
+reproduction-01,logistic,11,OKHS,652699867.1822809,0.001312
+reproduction-01,logistic,11,Deep OKHS,0.017731507504545278,2.9422e-05
+reproduction-01,logistic,23,Kernel DMD,0.005984394996437729,3.2412
+reproduction-01,logistic,23,OKHS,1.6512980790231619e+18,0.001312
+reproduction-01,logistic,23,Deep OKHS,0.0076272610279810495,2.9422e-05
+reproduction-01,logistic,37,Kernel DMD,0.008055572448513139,3.2412
+reproduction-01,logistic,37,OKHS,1.6034714506054648e+18,0.001312
+reproduction-01,logistic,37,Deep OKHS,0.015035152868700656,2.9422e-05
+reproduction-01,lotka,11,Kernel DMD,0.003037936596589466,4.1836
+reproduction-01,lotka,11,OKHS,1.8048512151447778e+30,0.0090993
+reproduction-01,lotka,11,Deep OKHS,0.5293827181231558,0.00079413
+reproduction-01,lotka,23,Kernel DMD,0.005024676968981774,4.1836
+reproduction-01,lotka,23,OKHS,294013107731923.2,0.0090993
+reproduction-01,lotka,23,Deep OKHS,1.4784282515870422,0.00079413
+reproduction-01,lotka,37,Kernel DMD,0.0023132843197577833,4.1836
+reproduction-01,lotka,37,OKHS,3.7084663559147e+19,0.0090993
+reproduction-01,lotka,37,Deep OKHS,0.7707375469395481,0.00079413
+reproduction-02,linear,11,Kernel DMD,0.00011120729305022368,0.74246
+reproduction-02,linear,11,OKHS,0.32657211569953887,9.3567e-08
+reproduction-02,linear,11,Deep OKHS,1.2517214003175276e-10,7.6991e-08
+reproduction-02,linear,23,Kernel DMD,0.0005610753789186382,0.74246
+reproduction-02,linear,23,OKHS,0.38077447097805117,9.3567e-08
+reproduction-02,linear,23,Deep OKHS,4.2496377508954684e-11,7.6991e-08
+reproduction-02,linear,37,Kernel DMD,0.0003807601754830572,0.74246
+reproduction-02,linear,37,OKHS,0.29925195964726314,9.3567e-08
+reproduction-02,linear,37,Deep OKHS,9.843045730275256e-11,7.6991e-08
+reproduction-02,logistic,11,Kernel DMD,0.005049186988494928,3.2412
+reproduction-02,logistic,11,OKHS,0.00978727602432317,0.001312
+reproduction-02,logistic,11,Deep OKHS,0.005454872200940741,2.9422e-05
+reproduction-02,logistic,23,Kernel DMD,0.005984394996437729,3.2412
+reproduction-02,logistic,23,OKHS,0.004510453822255539,0.001312
+reproduction-02,logistic,23,Deep OKHS,0.0012425859262063298,2.9422e-05
+reproduction-02,logistic,37,Kernel DMD,0.008055572448513139,3.2412
+reproduction-02,logistic,37,OKHS,0.00681117370152631,0.001312
+reproduction-02,logistic,37,Deep OKHS,0.0037836727558117444,2.9422e-05
+reproduction-02,lotka,11,Kernel DMD,0.003037936596589466,4.1836
+reproduction-02,lotka,11,OKHS,0.07021331689966796,0.0090993
+reproduction-02,lotka,11,Deep OKHS,0.05313719308980862,0.00079413
+reproduction-02,lotka,23,Kernel DMD,0.005024676968981774,4.1836
+reproduction-02,lotka,23,OKHS,0.21847018090002493,0.0090993
+reproduction-02,lotka,23,Deep OKHS,0.031877493682307606,0.00079413
+reproduction-02,lotka,37,Kernel DMD,0.0023132843197577833,4.1836
+reproduction-02,lotka,37,OKHS,0.12985371201313814,0.0090993
+reproduction-02,lotka,37,Deep OKHS,0.02262994414781254,0.00079413
+comparison,linear,41,Kernel DMD,7.833664342778663e-06,0.74246
+comparison,linear,41,OKHS,3.4353831563093352e-06,9.3567e-08
+comparison,linear,41,Deep OKHS,1.554707395746736e-08,7.6991e-08
+comparison,linear,53,Kernel DMD,2.250485574887641e-05,0.74246
+comparison,linear,53,OKHS,1.8755635571757972e-06,9.3567e-08
+comparison,linear,53,Deep OKHS,4.982557405738749e-09,7.6991e-08
+comparison,linear,67,Kernel DMD,3.594614739930815e-06,0.74246
+comparison,linear,67,OKHS,4.651185358901774e-06,9.3567e-08
+comparison,linear,67,Deep OKHS,1.2640981532757538e-08,7.6991e-08
+comparison,logistic,41,Kernel DMD,0.0002578064710893992,3.2412
+comparison,logistic,41,OKHS,0.0011182891591182628,0.001312
+comparison,logistic,41,Deep OKHS,0.014612806526733834,2.9422e-05
+comparison,logistic,53,Kernel DMD,0.0005435787055696994,3.2412
+comparison,logistic,53,OKHS,0.010094576861053889,0.001312
+comparison,logistic,53,Deep OKHS,0.015584300023424317,2.9422e-05
+comparison,logistic,67,Kernel DMD,0.0004047973447489063,3.2412
+comparison,logistic,67,OKHS,0.001748629549261656,0.001312
+comparison,logistic,67,Deep OKHS,0.011529458240155869,2.9422e-05
+comparison,lotka,41,Kernel DMD,0.003349229689787879,4.1836
+comparison,lotka,41,OKHS,0.03495694633361005,0.0090993
+comparison,lotka,41,Deep OKHS,0.7199465049125771,0.00079413
+comparison,lotka,53,Kernel DMD,0.007301483457202592,4.1836
+comparison,lotka,53,OKHS,0.03416902900555789,0.0090993
+comparison,lotka,53,Deep OKHS,0.7614195412130567,0.00079413
+comparison,lotka,67,Kernel DMD,0.0032220573982048558,4.1836
+comparison,lotka,67,OKHS,0.032399436593302126,0.0090993
+comparison,lotka,67,Deep OKHS,0.7244809554255462,0.00079413
+comparison-extension,quadratic,41,Kernel DMD,0.003063711540524966,1.8051
+comparison-extension,quadratic,41,OKHS,0.001017645667574646,2.5739e-05
+comparison-extension,quadratic,41,Deep OKHS,0.006911077330931994,4.0301e-06
+comparison-extension,quadratic,53,Kernel DMD,0.003660790149647754,1.8051
+comparison-extension,quadratic,53,OKHS,0.0008580920924249017,2.5739e-05
+comparison-extension,quadratic,53,Deep OKHS,0.009192449440391262,4.0301e-06
+comparison-extension,quadratic,67,Kernel DMD,0.0008809056505947643,1.8051
+comparison-extension,quadratic,67,OKHS,0.0009938475907908355,2.5739e-05
+comparison-extension,quadratic,67,Deep OKHS,0.008688258387155251,4.0301e-06
+comparison-extension,pendulum,41,Kernel DMD,0.005154755234777415,11.897
+comparison-extension,pendulum,41,OKHS,0.0004279233634908834,1.3266
+comparison-extension,pendulum,41,Deep OKHS,0.008589718267348221,0.63557
+comparison-extension,pendulum,53,Kernel DMD,0.0035573371404957876,11.897
+comparison-extension,pendulum,53,OKHS,0.000931953241841938,1.3266
+comparison-extension,pendulum,53,Deep OKHS,0.010872977392511564,0.63557
+comparison-extension,pendulum,67,Kernel DMD,0.012920969701398903,11.897
+comparison-extension,pendulum,67,OKHS,0.003977489100458038,1.3266
+comparison-extension,pendulum,67,Deep OKHS,0.018752731440451482,0.63557
+comparison-extension,van_der_pol,41,Kernel DMD,0.040334169294769656,10.501
+comparison-extension,van_der_pol,41,OKHS,0.35879144620390196,37.576
+comparison-extension,van_der_pol,41,Deep OKHS,0.2531253462804891,27.108
+comparison-extension,van_der_pol,53,Kernel DMD,0.028827852205213656,10.501
+comparison-extension,van_der_pol,53,OKHS,0.1733188258231275,37.576
+comparison-extension,van_der_pol,53,Deep OKHS,0.42312814711689317,27.108
+comparison-extension,van_der_pol,67,Kernel DMD,0.08373631352830338,10.501
+comparison-extension,van_der_pol,67,OKHS,0.29755574312131156,37.576
+comparison-extension,van_der_pol,67,Deep OKHS,0.32901755197129606,27.108
+comparison-extension,stuart_landau,41,Kernel DMD,0.011791141907089369,3.2608
+comparison-extension,stuart_landau,41,OKHS,0.07459210329358552,21.441
+comparison-extension,stuart_landau,41,Deep OKHS,0.2883642651130466,2.8504
+comparison-extension,stuart_landau,53,Kernel DMD,0.014422728917788565,3.2608
+comparison-extension,stuart_landau,53,OKHS,0.0787186922187341,21.441
+comparison-extension,stuart_landau,53,Deep OKHS,0.3045757542152779,2.8504
+comparison-extension,stuart_landau,67,Kernel DMD,0.014898684954059584,3.2608
+comparison-extension,stuart_landau,67,OKHS,0.08644796438917986,21.441
+comparison-extension,stuart_landau,67,Deep OKHS,0.33544679789154813,2.8504

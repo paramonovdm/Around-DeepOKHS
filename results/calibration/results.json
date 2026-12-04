@@ -1,0 +1,191 @@
+[
+  {
+    "case": "linear",
+    "seed": 41,
+    "original_val": 1.5794513868299937e-08,
+    "calibrated_val": 1.5140394198926932e-10,
+    "original": 1.4502105371760891e-08,
+    "calibrated": 1.3808871288138247e-10,
+    "selected": "d2-r3-reg1e-10"
+  },
+  {
+    "case": "linear",
+    "seed": 53,
+    "original_val": 7.3242313387941926e-09,
+    "calibrated_val": 1.2297984788596115e-10,
+    "original": 5.77036759178904e-09,
+    "calibrated": 1.1463776905237328e-10,
+    "selected": "d2-r3-reg1e-10"
+  },
+  {
+    "case": "linear",
+    "seed": 67,
+    "original_val": 1.0299431142378433e-08,
+    "calibrated_val": 1.0080697425264426e-10,
+    "original": 1.5007825282811213e-08,
+    "calibrated": 1.454976725431315e-10,
+    "selected": "d1-r3-reg1e-10"
+  },
+  {
+    "case": "logistic",
+    "seed": 41,
+    "original_val": 0.013689449694223125,
+    "calibrated_val": 0.001068887833815295,
+    "original": 0.014341668526165077,
+    "calibrated": 0.0009502374025911773,
+    "selected": "d1-r7-reg1e-10"
+  },
+  {
+    "case": "logistic",
+    "seed": 53,
+    "original_val": 0.0199323610606413,
+    "calibrated_val": 0.00019092220607617574,
+    "original": 0.01704340698511395,
+    "calibrated": 0.0019472053112760447,
+    "selected": "d2-r6-reg1e-10"
+  },
+  {
+    "case": "logistic",
+    "seed": 67,
+    "original_val": 0.011762682999587732,
+    "calibrated_val": 0.001536693377567579,
+    "original": 0.0071734611252239405,
+    "calibrated": 0.001042264198631459,
+    "selected": "d1-r7-reg0.001"
+  },
+  {
+    "case": "quadratic",
+    "seed": 41,
+    "original_val": 0.006811130431550473,
+    "calibrated_val": 0.0005184473748027429,
+    "original": 0.005619026887681677,
+    "calibrated": 0.0008767381231238024,
+    "selected": "d2-r9-reg0.001"
+  },
+  {
+    "case": "quadratic",
+    "seed": 53,
+    "original_val": 0.006805499337020847,
+    "calibrated_val": 0.0005785743084663614,
+    "original": 0.008582745949239412,
+    "calibrated": 0.002165626938706735,
+    "selected": "d0-r3-reg0.001"
+  },
+  {
+    "case": "quadratic",
+    "seed": 67,
+    "original_val": 0.0069597237193504986,
+    "calibrated_val": 0.0009682210147723932,
+    "original": 0.008167462107814499,
+    "calibrated": 0.0008085257723911606,
+    "selected": "d0-r6-reg0.001"
+  },
+  {
+    "case": "lotka",
+    "seed": 41,
+    "original_val": 0.5666558192950727,
+    "calibrated_val": 0.0009661667589908809,
+    "original": 0.9112555813624363,
+    "calibrated": 0.0022312538875802015,
+    "selected": "d5-r27-reg0.001"
+  },
+  {
+    "case": "lotka",
+    "seed": 53,
+    "original_val": 0.7513205831701946,
+    "calibrated_val": 0.001502019964225651,
+    "original": 0.8819898203103789,
+    "calibrated": 0.001453927528463724,
+    "selected": "d4-r16-reg1e-10"
+  },
+  {
+    "case": "lotka",
+    "seed": 67,
+    "original_val": 1.1165379511656857,
+    "calibrated_val": 0.00281815856091182,
+    "original": 0.7307142646580455,
+    "calibrated": 0.0022814445516378887,
+    "selected": "d5-r16-reg1e-06"
+  },
+  {
+    "case": "pendulum",
+    "seed": 41,
+    "original_val": 0.013955265241743871,
+    "calibrated_val": 0.0005419192701111085,
+    "original": 0.026645758119196276,
+    "calibrated": 0.001013727711447303,
+    "selected": "d4-r21-reg0.001"
+  },
+  {
+    "case": "pendulum",
+    "seed": 53,
+    "original_val": 0.010327429632802013,
+    "calibrated_val": 0.000285770480622764,
+    "original": 0.01514966755708383,
+    "calibrated": 0.0019252212576269365,
+    "selected": "d5-r22-reg1e-10"
+  },
+  {
+    "case": "pendulum",
+    "seed": 67,
+    "original_val": 0.017051890545108875,
+    "calibrated_val": 0.0014816688822177808,
+    "original": 0.020225627087449446,
+    "calibrated": 0.0013512823749910034,
+    "selected": "d4-r16-reg1e-06"
+  },
+  {
+    "case": "van_der_pol",
+    "seed": 41,
+    "original_val": 0.25548420496420066,
+    "calibrated_val": 0.12663717659527204,
+    "original": 0.3233390242523045,
+    "calibrated": 0.10884703195599421,
+    "selected": "d5-r22-reg1e-10"
+  },
+  {
+    "case": "van_der_pol",
+    "seed": 53,
+    "original_val": 0.3662739238007454,
+    "calibrated_val": 0.18097647875708706,
+    "original": 0.4184488224397888,
+    "calibrated": 0.13581227892666353,
+    "selected": "d3-r10-reg1e-10"
+  },
+  {
+    "case": "van_der_pol",
+    "seed": 67,
+    "original_val": 0.271526949307854,
+    "calibrated_val": 0.17108001204781859,
+    "original": 0.31996008001093706,
+    "calibrated": 0.16059987290979325,
+    "selected": "d0-r3-reg1e-10"
+  },
+  {
+    "case": "stuart_landau",
+    "seed": 41,
+    "original_val": 0.2894141499635539,
+    "calibrated_val": 0.0034477169853444926,
+    "original": 0.3021322686247179,
+    "calibrated": 0.0051682181140326735,
+    "selected": "d5-r27-reg0.001"
+  },
+  {
+    "case": "stuart_landau",
+    "seed": 53,
+    "original_val": 0.30718000218936203,
+    "calibrated_val": 0.004777999762562925,
+    "original": 0.3109002676876578,
+    "calibrated": 0.004645705978573838,
+    "selected": "d4-r20-reg0.001"
+  },
+  {
+    "case": "stuart_landau",
+    "seed": 67,
+    "original_val": 0.35421549022607085,
+    "calibrated_val": 0.008533225214408802,
+    "original": 0.3423754013657299,
+    "calibrated": 0.0066438663251424486,
+    "selected": "d5-r22-reg0.001"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "system": "van_der_pol",
+  "seed": 53,
+  "best_epoch": 35,
+  "validation_mse": 0.3662739238007454,
+  "mse": {
+    "Kernel DMD": 0.028827852205213656,
+    "OKHS": 0.1733188258231275,
+    "Deep OKHS": 0.42312814711689317
+  },
+  "paper": {
+    "Kernel DMD": 10.501,
+    "OKHS": 37.576,
+    "Deep OKHS": 27.108
+  },
+  "reference_refinement_max_abs": 0.0008594575182871989,
+  "elapsed_s": 8.949979126999096
+}

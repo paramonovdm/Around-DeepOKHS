@@ -1,0 +1,7 @@
+iteration=1 median_gain=0.866323 stalls=0/3
+iteration=2 median_gain=0.048222 stalls=0/3
+iteration=3 median_gain=0.043678 stalls=0/3
+iteration=4 median_gain=0.030689 stalls=0/3
+iteration=5 median_gain=0.000000 stalls=1/3
+iteration=6 median_gain=0.000000 stalls=2/3
+iteration=7 median_gain=0.000000 stalls=3/3

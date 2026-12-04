@@ -1,0 +1,18 @@
+{
+  "system": "logistic",
+  "seed": 11,
+  "best_epoch": 80,
+  "validation_mse": 0.016058527103935523,
+  "mse": {
+    "Kernel DMD": 0.005049186988494928,
+    "OKHS": 652699867.1822809,
+    "Deep OKHS": 0.017731507504545278
+  },
+  "paper": {
+    "Kernel DMD": 3.2412,
+    "OKHS": 0.001312,
+    "Deep OKHS": 2.9422e-05
+  },
+  "reference_refinement_max_abs": 4.269693635555738e-05,
+  "elapsed_s": 6.980887402998633
+}

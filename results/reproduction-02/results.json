@@ -1,0 +1,164 @@
+[
+  {
+    "system": "linear",
+    "seed": 11,
+    "best_epoch": 5,
+    "validation_mse": 1.2763442282500028e-10,
+    "mse": {
+      "Kernel DMD": 0.00011120729305022368,
+      "OKHS": 0.32657211569953887,
+      "Deep OKHS": 1.2517214003175276e-10
+    },
+    "paper": {
+      "Kernel DMD": 0.74246,
+      "OKHS": 9.3567e-08,
+      "Deep OKHS": 7.6991e-08
+    },
+    "reference_refinement_max_abs": 0.0,
+    "elapsed_s": 9.759357112001453
+  },
+  {
+    "system": "linear",
+    "seed": 23,
+    "best_epoch": 80,
+    "validation_mse": 3.7701281860099654e-11,
+    "mse": {
+      "Kernel DMD": 0.0005610753789186382,
+      "OKHS": 0.38077447097805117,
+      "Deep OKHS": 4.2496377508954684e-11
+    },
+    "paper": {
+      "Kernel DMD": 0.74246,
+      "OKHS": 9.3567e-08,
+      "Deep OKHS": 7.6991e-08
+    },
+    "reference_refinement_max_abs": 0.0,
+    "elapsed_s": 8.464536779996706
+  },
+  {
+    "system": "linear",
+    "seed": 37,
+    "best_epoch": 80,
+    "validation_mse": 1.117037887343113e-10,
+    "mse": {
+      "Kernel DMD": 0.0003807601754830572,
+      "OKHS": 0.29925195964726314,
+      "Deep OKHS": 9.843045730275256e-11
+    },
+    "paper": {
+      "Kernel DMD": 0.74246,
+      "OKHS": 9.3567e-08,
+      "Deep OKHS": 7.6991e-08
+    },
+    "reference_refinement_max_abs": 0.0,
+    "elapsed_s": 8.612803331998293
+  },
+  {
+    "system": "logistic",
+    "seed": 11,
+    "best_epoch": 55,
+    "validation_mse": 0.004937022107911617,
+    "mse": {
+      "Kernel DMD": 0.005049186988494928,
+      "OKHS": 0.00978727602432317,
+      "Deep OKHS": 0.005454872200940741
+    },
+    "paper": {
+      "Kernel DMD": 3.2412,
+      "OKHS": 0.001312,
+      "Deep OKHS": 2.9422e-05
+    },
+    "reference_refinement_max_abs": 4.269693635555738e-05,
+    "elapsed_s": 8.621149696999055
+  },
+  {
+    "system": "logistic",
+    "seed": 23,
+    "best_epoch": 80,
+    "validation_mse": 0.0014092251495250977,
+    "mse": {
+      "Kernel DMD": 0.005984394996437729,
+      "OKHS": 0.004510453822255539,
+      "Deep OKHS": 0.0012425859262063298
+    },
+    "paper": {
+      "Kernel DMD": 3.2412,
+      "OKHS": 0.001312,
+      "Deep OKHS": 2.9422e-05
+    },
+    "reference_refinement_max_abs": 3.036764048403029e-05,
+    "elapsed_s": 8.85220741500234
+  },
+  {
+    "system": "logistic",
+    "seed": 37,
+    "best_epoch": 80,
+    "validation_mse": 0.004326956275614113,
+    "mse": {
+      "Kernel DMD": 0.008055572448513139,
+      "OKHS": 0.00681117370152631,
+      "Deep OKHS": 0.0037836727558117444
+    },
+    "paper": {
+      "Kernel DMD": 3.2412,
+      "OKHS": 0.001312,
+      "Deep OKHS": 2.9422e-05
+    },
+    "reference_refinement_max_abs": 3.5774036535485276e-05,
+    "elapsed_s": 9.18954229800147
+  },
+  {
+    "system": "lotka",
+    "seed": 11,
+    "best_epoch": 70,
+    "validation_mse": 0.07910975757443221,
+    "mse": {
+      "Kernel DMD": 0.003037936596589466,
+      "OKHS": 0.07021331689966796,
+      "Deep OKHS": 0.05313719308980862
+    },
+    "paper": {
+      "Kernel DMD": 4.1836,
+      "OKHS": 0.0090993,
+      "Deep OKHS": 0.00079413
+    },
+    "reference_refinement_max_abs": 0.0012126761468054248,
+    "elapsed_s": 9.283443416999944
+  },
+  {
+    "system": "lotka",
+    "seed": 23,
+    "best_epoch": 40,
+    "validation_mse": 0.03438270486758686,
+    "mse": {
+      "Kernel DMD": 0.005024676968981774,
+      "OKHS": 0.21847018090002493,
+      "Deep OKHS": 0.031877493682307606
+    },
+    "paper": {
+      "Kernel DMD": 4.1836,
+      "OKHS": 0.0090993,
+      "Deep OKHS": 0.00079413
+    },
+    "reference_refinement_max_abs": 0.0007339884107175898,
+    "elapsed_s": 10.693489151999529
+  },
+  {
+    "system": "lotka",
+    "seed": 37,
+    "best_epoch": 80,
+    "validation_mse": 0.048785460344961264,
+    "mse": {
+      "Kernel DMD": 0.0023132843197577833,
+      "OKHS": 0.12985371201313814,
+      "Deep OKHS": 0.02262994414781254
+    },
+    "paper": {
+      "Kernel DMD": 4.1836,
+      "OKHS": 0.0090993,
+      "Deep OKHS": 0.00079413
+    },
+    "reference_refinement_max_abs": 0.0016097296014576656,
+    "elapsed_s": 9.746937452997372
+  }
+]

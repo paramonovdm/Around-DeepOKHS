@@ -1,0 +1,18 @@
+{
+  "system": "lotka",
+  "seed": 11,
+  "best_epoch": 25,
+  "validation_mse": 0.7262873007423628,
+  "mse": {
+    "Kernel DMD": 0.003037936596589466,
+    "OKHS": 1.8048512151447778e+30,
+    "Deep OKHS": 0.5293827181231558
+  },
+  "paper": {
+    "Kernel DMD": 4.1836,
+    "OKHS": 0.0090993,
+    "Deep OKHS": 0.00079413
+  },
+  "reference_refinement_max_abs": 0.0012126761468054248,
+  "elapsed_s": 7.253781933002756
+}

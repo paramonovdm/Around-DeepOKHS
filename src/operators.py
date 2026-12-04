@@ -2,6 +2,7 @@
 import numpy as np
 import torch
 from scipy.interpolate import CubicSpline
+from scipy.linalg import expm
 from scipy.special import roots_jacobi, gamma
 from pymittagleffler import mittag_leffler
 
@@ -100,6 +101,22 @@ def read(z, x):
     return np.linalg.lstsq(z.reshape(-1,z.shape[-1]), x.reshape(-1,x.shape[-1]), rcond=1e-8)[0]
 
 
+def modal_transfer(matrix, readout, time, q):
+    """Propagate columns without silently inverting a deficient eigenbasis."""
+    vals, vec = np.linalg.eig(matrix)
+    if np.linalg.matrix_rank(vec) < len(vals):
+        if q == 1:
+            return np.stack([expm(t * matrix) @ readout for t in time])
+        raise ArithmeticError("Fractional modal forecast requires a complete eigenbasis")
+    factor = mittag_leffler(time[:,None]**q*vals[None,:],q,1)
+    transfer = np.einsum('ij,tj,jk->tik',vec,factor,np.linalg.solve(vec,readout))
+    if not np.isfinite(transfer).all():
+        raise ArithmeticError("Nonfinite modal forecast")
+    if np.max(np.abs(transfer.imag)) > 1e-5*max(1,np.abs(transfer).max()):
+        raise ArithmeticError("Complex modal reconstruction failed")
+    return transfer.real
+
+
 def forecast(matrix, readout, initial_features, observed, time, prefix, q, discrete=False):
     # Columns of transfer[t] map initial row features to physical outputs.
     # Fit initial feature coefficients to the entire available prefix, with
@@ -110,12 +127,7 @@ def forecast(matrix, readout, initial_features, observed, time, prefix, q, discr
             transfer.append(matrix @ transfer[-1])
         transfer = np.stack(transfer)
     else:
-        vals, vec = np.linalg.eig(matrix)
-        factor = mittag_leffler(time[:,None]**q*vals[None,:],q,1)
-        transfer = np.einsum('ij,tj,jk->tik',vec,factor,np.linalg.solve(vec,readout))
-        if np.max(np.abs(transfer.imag)) > 1e-5*max(1,np.abs(transfer).max()):
-            raise ArithmeticError('Complex modal reconstruction failed')
-        transfer = transfer.real
+        transfer = modal_transfer(matrix,readout,time,q)
     design = transfer[prefix].transpose(0,2,1).reshape(-1,len(matrix))
     residual = observed.reshape(len(observed),-1) - initial_features @ design.T
     ridge = 1e-6 * max(np.linalg.norm(design,2)**2,1.)
