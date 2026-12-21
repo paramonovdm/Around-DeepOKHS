@@ -1,0 +1,10 @@
+{
+  "case": "quadratic",
+  "seed": 67,
+  "rank": 2,
+  "rule": "random",
+  "iteration": 80,
+  "validation": 0.3310004937295464,
+  "candidates": 3,
+  "seconds": 2.7057006740069482
+}

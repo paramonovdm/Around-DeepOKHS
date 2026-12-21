@@ -18,10 +18,12 @@ def summarize(folder):
         raise ValueError("No comparable subspaces in choices.csv")
     total = len({(r['case'], r['seed']) for r in all_rows})
     eligible = len({(r['case'], r['seed']) for r in rows})
-    lines=['# Выбор подпространства по целевой ошибке','',
-           f'Серия {folder.name}. Комбинаций системы и seed с альтернативой: {eligible} из {total}. Для каждого правила лучший декодер повторно обучен на всех калибровочных траекториях. Тестовый оракул выбирает минимум по тем же кандидатам и декодерам только задним числом.','',
+    lines=['# Как цель влияет на выбор пары мод','',
+           f'Серия {folder.name}. В {eligible} из {total} случаев есть выбор между парами. После выбора заново учим считывание по всем калибровочным данным. Тестовый минимум находим только для проверки.\n\nЦели — прогноз (forecast), восстановление (reconstruct) или оба сразу (joint). Выбираем по спектру (trace), объяснённой энергии (energy), перекрёстной проверке (cv) или валидации (val).','',
            '| Цель | Правило | Совпадение с тестовым минимумом | В пределах 10% от него | Максимальное отношение к минимуму |',
            '|---|---|---:|---:|---:|']
+    if any(r['rule']=='guarded' for r in rows):
+        lines[2] += ' Вариант guarded сохраняет главную по спектру пару при неубедительном выигрыше CV.'
     for goal in ['forecast','reconstruct','joint']:
         for rule in ['trace','energy','cv','guarded','val']:
             g=[r for r in rows if r['goal']==goal and r['rule']==rule]
@@ -29,7 +31,7 @@ def summarize(folder):
                 continue
             ratios=np.array([float(r['loss'])/float(r['oracle']) for r in g])
             lines.append(f"| {goal} | {rule} | {sum(int(r['hit']) for r in g)}/{len(g)} | {sum(ratios<=1.1)}/{len(g)} | {ratios.max():.3g} |")
-    lines+=['','## Медианы отношений ошибок CV к спектральному правилу внутри задачи','',
+    lines+=['','## Как меняется ошибка, если выбирать по перекрёстной проверке вместо спектра','',
             '| Система | Восстановление | Прогноз | Общая цель |','|---|---:|---:|---:|']
     values=[]
     for case in POOL:
@@ -44,7 +46,7 @@ def summarize(folder):
     values=np.asarray(values)
     for group,idx in [('Диплом',[i for i,c in enumerate(POOL) if c not in ADDED]),('Контрольные',[i for i,c in enumerate(POOL) if c in ADDED])]:
         lines.append('| '+group+' (медиана по системам) | '+' | '.join(f'{v:.4g}' for v in np.median(values[idx],axis=0))+' |')
-    lines+=['','Меньше единицы — преимущество CV. Для прогноза равенство на большинстве точных задач ожидаемо: медленные моды там уже оптимальны. Различия меньше машинной точности не интерпретируются как подтверждение разницы методов.']
+    lines+=['','Для каждой системы приведена медиана отношений ошибки CV к ошибке спектрального правила. Значение меньше единицы означает преимущество CV. На многих контрольных задачах медленные моды уже дают лучший прогноз, поэтому оба способа равны. Разницу в пределах машинной точности не учитываем.']
     (folder/'REPORT.md').write_text('\n'.join(lines)+'\n')
     fig,ax=plt.subplots(figsize=(9,5),layout='constrained')
     for i,label in enumerate(['Восстановление','Прогноз','Совместно']):

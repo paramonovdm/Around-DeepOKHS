@@ -1,0 +1,144 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+logistic 41 maps2 15 validation 0.00011405
+logistic 53 maps2 15 validation 0.0015157
+linear 67 maps2 80 validation 5.2765e-12
+linear 41 maps2 80 validation 6.1388e-12
+linear 53 maps2 80 validation 7.4566e-12
+linear 67 dynamics2 15 validation 6.1236e-22
+linear 41 dynamics2 20 validation 4.0208e-22
+logistic 41 dynamics2 35 validation 9.4658e-05
+linear 53 dynamics2 20 validation 4.1498e-22
+logistic 53 dynamics2 15 validation 0.0011943
+linear 67 space2 15 validation 5.7818e-22
+linear 41 space2 20 validation 1.7251e-21
+linear 53 space2 20 validation 7.2568e-22
+logistic 41 space2 55 validation 2.2715e-05
+linear 67 joint2 15 validation 5.7837e-22
+logistic 53 space2 65 validation 3.8885e-05
+linear 41 joint2 20 validation 8.0973e-22
+linear 53 joint2 20 validation 8.2193e-22
+linear 67 direct2 25 validation 9.9018e-15
+linear 41 direct2 25 validation 1.1601e-15
+1/21 11.0s ETA 219.3s
+logistic 41 joint2 80 validation 2.4638e-05
+logistic 53 joint2 65 validation 3.9209e-05
+logistic 67 maps2 80 validation 0.00095497
+linear 53 direct2 80 validation 2.5902e-15
+2/21 12.8s ETA 121.7s
+3/21 12.8s ETA 76.9s
+quadratic 41 maps2 50 validation 0.021464
+logistic 67 dynamics2 25 validation 0.00053545
+quadratic 53 maps2 50 validation 0.068325
+logistic 41 direct2 80 validation 2.3609e-05
+quadratic 41 dynamics2 20 validation 0.021405
+logistic 53 direct2 80 validation 3.5779e-05
+logistic 67 space2 20 validation 0.00014469
+quadratic 53 dynamics2 20 validation 0.067673
+quadratic 53 space2 25 validation 0.0040197
+quadratic 41 space2 80 validation 0.00013732
+logistic 41 joint4 60 validation 1.2086e-05
+4/21 19.0s ETA 80.9s
+logistic 53 joint4 70 validation 1.0517e-05
+5/21 19.8s ETA 63.2s
+logistic 67 joint2 70 validation 0.00012843
+quadratic 53 joint2 25 validation 0.0017293
+quadratic 67 maps2 20 validation 0.0012688
+lotka 41 maps2 30 validation 0.0071845
+quadratic 41 joint2 80 validation 0.00013992
+logistic 67 direct2 20 validation 0.00013371
+quadratic 67 dynamics2 40 validation 0.0012684
+quadratic 53 direct2 45 validation 0.0010944
+lotka 41 dynamics2 80 validation 0.0069484
+lotka 53 maps2 20 validation 0.013462
+quadratic 41 direct2 75 validation 0.00011073
+quadratic 67 space2 60 validation 0.00028789
+logistic 67 joint4 80 validation 5.4692e-05
+6/21 26.2s ETA 65.5s
+lotka 41 space2 80 validation 0.0072166
+lotka 53 dynamics2 80 validation 0.012577
+lotka 67 maps2 60 validation 0.010787
+quadratic 41 joint4 60 validation 3.329e-05
+7/21 29.5s ETA 58.9s
+8/21 29.5s ETA 47.9s
+quadratic 67 joint2 60 validation 0.00029055
+pendulum 41 maps2 5 validation 0.0065243
+lotka 53 space2 60 validation 0.011761
+pendulum 41 dynamics2 20 validation 0.0014376
+lotka 41 joint2 70 validation 0.0072354
+lotka 67 dynamics2 70 validation 0.0082415
+pendulum 41 space2 20 validation 0.0014306
+quadratic 67 direct2 75 validation 0.00029792
+lotka 53 joint2 60 validation 0.01174
+lotka 67 space2 45 validation 0.008814
+pendulum 41 joint2 20 validation 0.0014306
+lotka 41 direct2 80 validation 0.0069867
+quadratic 67 joint4 55 validation 0.00013162
+9/21 38.0s ETA 50.6s
+lotka 53 direct2 60 validation 0.011547
+pendulum 41 direct2 35 validation 0.00038713
+lotka 67 joint2 50 validation 0.0089307
+pendulum 53 maps2 5 validation 0.0029523
+pendulum 53 dynamics2 5 validation 0.0022659
+lotka 41 joint4 80 validation 9.7153e-05
+10/21 41.4s ETA 45.5s
+pendulum 53 space2 10 validation 0.00041366
+pendulum 67 maps2 5 validation 0.0055935
+lotka 53 joint4 80 validation 0.00020962
+11/21 42.8s ETA 38.9s
+pendulum 67 dynamics2 5 validation 0.004219
+lotka 67 direct2 70 validation 0.0084269
+pendulum 53 joint2 10 validation 0.00041366
+pendulum 41 joint4 80 validation 0.00016386
+pendulum 67 space2 5 validation 0.0032143
+van_der_pol 41 maps2 30 validation 0.082939
+van_der_pol 53 maps2 25 validation 0.052487
+pendulum 53 direct2 20 validation 0.00037547
+pendulum 67 joint2 5 validation 0.0032144
+pendulum 67 direct2 10 validation 0.0022785
+van_der_pol 41 dynamics2 50 validation 0.080538
+van_der_pol 53 dynamics2 50 validation 0.045961
+lotka 67 joint4 65 validation 0.001297
+12/21 48.9s ETA 36.7s
+13/21 48.9s ETA 30.1s
+van_der_pol 53 space2 10 validation 0.041684
+van_der_pol 41 space2 30 validation 0.027155
+van_der_pol 67 maps2 40 validation 0.082682
+van_der_pol 53 joint2 10 validation 0.041499
+pendulum 53 joint4 65 validation 0.00049856
+14/21 51.7s ETA 25.8s
+stuart_landau 41 maps2 5 validation 0.008874
+pendulum 67 joint4 75 validation 0.00060749
+15/21 52.8s ETA 21.1s
+stuart_landau 41 dynamics2 10 validation 0.0064394
+van_der_pol 41 joint2 30 validation 0.027272
+van_der_pol 67 dynamics2 55 validation 0.053374
+van_der_pol 53 direct2 30 validation 0.058423
+stuart_landau 41 space2 5 validation 0.0064291
+stuart_landau 53 maps2 55 validation 0.0092206
+stuart_landau 53 dynamics2 10 validation 0.0087346
+van_der_pol 41 direct2 25 validation 0.02701
+stuart_landau 41 joint2 5 validation 0.0064291
+stuart_landau 53 space2 5 validation 0.008718
+van_der_pol 67 space2 80 validation 0.06039
+van_der_pol 53 joint4 40 validation 0.027883
+stuart_landau 67 maps2 5 validation 0.015298
+stuart_landau 53 joint2 5 validation 0.0087179
+stuart_landau 41 direct2 30 validation 0.0086907
+stuart_landau 67 dynamics2 10 validation 0.010269
+van_der_pol 41 joint4 45 validation 0.022267
+16/21 60.4s ETA 18.9s
+17/21 60.4s ETA 14.2s
+stuart_landau 67 space2 10 validation 0.010255
+van_der_pol 67 joint2 80 validation 0.069133
+stuart_landau 67 joint2 10 validation 0.010255
+stuart_landau 53 direct2 50 validation 0.014339
+stuart_landau 41 joint4 40 validation 0.00037669
+van_der_pol 67 direct2 50 validation 0.098217
+18/21 64.6s ETA 10.8s
+19/21 64.6s ETA 6.8s
+stuart_landau 67 direct2 45 validation 0.04973
+stuart_landau 53 joint4 55 validation 0.00050745
+20/21 66.8s ETA 3.3s
+stuart_landau 67 joint4 65 validation 0.0013683
+21/21 70.2s ETA 0.0s

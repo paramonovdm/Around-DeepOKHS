@@ -1,0 +1,14 @@
+{
+  "case": "van_der_pol",
+  "seed": 53,
+  "variant": "maps2",
+  "rank": 2,
+  "full_rank": 10,
+  "iteration": 25,
+  "validation": 0.05248746202300165,
+  "start": 0.057443401434420324,
+  "ids": [
+    6
+  ],
+  "anchor": 1.0
+}

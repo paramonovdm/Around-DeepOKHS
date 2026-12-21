@@ -1,0 +1,15 @@
+{
+  "case": "lotka",
+  "seed": 53,
+  "variant": "direct2",
+  "rank": 2,
+  "full_rank": 16,
+  "iteration": 60,
+  "validation": 0.011546740471317936,
+  "start": 0.014058528636843728,
+  "ids": [
+    12,
+    13
+  ],
+  "anchor": 1.0
+}

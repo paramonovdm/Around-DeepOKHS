@@ -1,0 +1,14 @@
+{
+  "case": "stuart_landau",
+  "seed": 41,
+  "variant": "direct2",
+  "rank": 2,
+  "full_rank": 27,
+  "iteration": 30,
+  "validation": 0.008690699665083809,
+  "start": 0.016320499539255854,
+  "ids": [
+    21
+  ],
+  "anchor": 1.0
+}

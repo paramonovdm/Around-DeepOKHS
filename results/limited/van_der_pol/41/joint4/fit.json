@@ -1,0 +1,15 @@
+{
+  "case": "van_der_pol",
+  "seed": 41,
+  "variant": "joint4",
+  "rank": 4,
+  "full_rank": 22,
+  "iteration": 45,
+  "validation": 0.022266515528142464,
+  "start": 0.05081082344866396,
+  "ids": [
+    14,
+    17
+  ],
+  "anchor": 100.0
+}

@@ -1,0 +1,7 @@
+{
+  "case": "van_der_pol",
+  "seed": 109,
+  "best": "d3-r10-reg0.001",
+  "used": "d3-r10-reg0.001",
+  "rank": 10
+}

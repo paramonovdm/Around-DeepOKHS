@@ -1,0 +1,14 @@
+{
+  "case": "quadratic",
+  "seed": 41,
+  "variant": "dynamics2",
+  "rank": 2,
+  "full_rank": 9,
+  "iteration": 20,
+  "validation": 0.021405126039840763,
+  "start": 0.044737030792473084,
+  "ids": [
+    3
+  ],
+  "anchor": 100.0
+}

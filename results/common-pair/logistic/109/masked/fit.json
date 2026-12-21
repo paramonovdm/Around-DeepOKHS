@@ -1,0 +1,14 @@
+{
+  "case": "logistic",
+  "seed": 109,
+  "method": "masked",
+  "rank": 6,
+  "candidates": 2,
+  "iteration": 80,
+  "validation": 4.110434579977921e-05,
+  "mandatory": [
+    4,
+    5
+  ],
+  "seconds": 2.9232974699989427
+}

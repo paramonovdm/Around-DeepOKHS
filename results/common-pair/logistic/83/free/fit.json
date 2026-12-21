@@ -1,0 +1,11 @@
+{
+  "case": "logistic",
+  "seed": 83,
+  "method": "free",
+  "rank": 8,
+  "candidates": 6,
+  "iteration": 80,
+  "validation": 2.4352143671401117e-05,
+  "mandatory": [],
+  "seconds": 3.568021701008547
+}

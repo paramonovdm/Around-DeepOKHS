@@ -1,0 +1,14 @@
+{
+  "case": "van_der_pol",
+  "seed": 67,
+  "variant": "direct2",
+  "rank": 2,
+  "full_rank": 3,
+  "iteration": 50,
+  "validation": 0.09821726849772583,
+  "start": 0.15443633729475426,
+  "ids": [
+    0
+  ],
+  "anchor": 1.0
+}

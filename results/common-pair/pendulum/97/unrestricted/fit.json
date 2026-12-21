@@ -1,0 +1,11 @@
+{
+  "case": "pendulum",
+  "seed": 97,
+  "method": "unrestricted",
+  "rank": 27,
+  "candidates": 102,
+  "iteration": 5,
+  "validation": 0.00025383726463831243,
+  "mandatory": [],
+  "seconds": 4.502144332014723
+}

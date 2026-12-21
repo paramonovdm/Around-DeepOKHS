@@ -1,0 +1,14 @@
+{
+  "case": "stuart_landau",
+  "seed": 53,
+  "variant": "dynamics2",
+  "rank": 2,
+  "full_rank": 20,
+  "iteration": 10,
+  "validation": 0.008734647458597814,
+  "start": 0.014623362971280576,
+  "ids": [
+    13
+  ],
+  "anchor": 1e-06
+}

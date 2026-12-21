@@ -17,12 +17,12 @@ def main(folder):
     def load(file):
         return np.genfromtxt(file,delimiter=',',names=True,dtype=None,encoding='utf-8')
     data = np.concatenate([load(folder/'scores.csv'),load(folder/'validation-pairs'/'scores.csv')])
-    lines = ['# Проверка предпочтения медленных мод', '',
-             'В таблицах приведены медианы по 24 повторам. Угол и спектральная ошибка всегда измерены до целевого медленного пространства. Невязка вычислена по истинному генератору только для оценки.','']
+    lines = ['# Когда выгодно искать медленные моды', '',
+             'Сравните поиск по невязке (closure) с предпочтением медленных (slow) или быстрых (fast) мод. Чем меньше MSE, тем точнее прогноз. Угол и ошибку λ измеряем относительно истинного медленного пространства. Невязку по известному генератору считаем только для проверки. В таблицах даны медианы 24 повторов.']
     fig,axes = plt.subplots(2,2,figsize=(9,7),layout='constrained')
     for i,q in enumerate([.8,1.]):
         series = {}
-        lines += [f'## Порядок {q}','',
+        lines += ['',f'## Порядок {q}','',
                   '| Метод | Макс. угол, ° | Макс. ошибка λ | Отн. невязка | MSE ранняя | MSE дальняя | MSE быстрых координат, дальняя |',
                   '|---|---:|---:|---:|---:|---:|---:|']
         for m in METHODS+['validation_pairs']:
@@ -31,11 +31,11 @@ def main(folder):
             series[m] = g
             vals = [np.median(g[k]) for k in ['angle_deg','eig_max_error','closure','early','late','fast_output']]
             lines.append('| '+m+' | '+' | '.join(f'{v:.5g}' for v in vals)+' |')
-        lines += ['','Отношения ошибок рассчитаны внутри каждого повтора, затем взята медиана. Интервалы — парный процентильный bootstrap (10 000 выборок).','']
+        lines += ['', 'Для каждого повтора делим ошибку первого метода на ошибку второго. Ниже — медиана отношений и 95%-й интервал по 10 000 парных бутстреп-выборок.', '']
         for key,num,den in [('late','slow','closure'),('fast_output','slow','closure'),('fast_output','fast','slow'),('late','validation_pairs','slow')]:
             ratios = series[num][key]/series[den][key]
             lo,hi = interval(ratios)
-            lines.append(f'- {key}, {num}/{den}: {np.median(ratios):.5g}, 95% [{lo:.5g}, {hi:.5g}], числитель меньше в {sum(ratios<1)}/24.')
+            lines.append(f'- {"Всё состояние" if key=="late" else "Быстрые координаты"}, {num}/{den} — {np.median(ratios):.5g} [{lo:.5g}, {hi:.5g}]. Первый точнее в {sum(ratios<1)}/24.')
         for j,key in enumerate(['late','angle_deg']):
             ax = axes[i,j]
             for u,v in zip(series['closure'][key],series['slow'][key]):
@@ -43,7 +43,7 @@ def main(folder):
             ax.set_xticks([0,1],['Только невязка','Медленные моды'])
             ax.set_yscale('log')
             ax.set_title(f'q = {q} · '+('Дальняя MSE' if j==0 else 'Угол, градусы'))
-    lines += ['','closure минимизирует невязку. slow и fast добавляют спектральное предпочтение. eigh использует прямое разложение оценки генератора, oracle знает истинное медленное пространство и генератор. Дополнительный контроль validation_pairs перебирает все 15 пар собственных векторов оценённой матрицы с выбором по дальнему прогнозу на валидации. Для всех вариантов используется одинаковая процедура восстановления.']
+    lines += ['', 'Для обоих порядков сравниваем дальние прогнозы на интервале от 4 до 8. Метод eigh использует спектр оценённой матрицы, oracle знает точное медленное пространство и генератор, validation_pairs выбирает по валидации лучшую из 15 пар оценённых собственных векторов. Состояние во всех вариантах восстанавливаем одинаково.']
     fig.savefig(folder/'paired.png',dpi=150)
     plt.close(fig)
     (folder/'REPORT.md').write_text('\n'.join(lines)+'\n')

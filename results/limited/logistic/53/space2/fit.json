@@ -1,0 +1,14 @@
+{
+  "case": "logistic",
+  "seed": 53,
+  "variant": "space2",
+  "rank": 2,
+  "full_rank": 6,
+  "iteration": 65,
+  "validation": 3.888501963918179e-05,
+  "start": 0.005181506223821816,
+  "ids": [
+    2
+  ],
+  "anchor": 100.0
+}

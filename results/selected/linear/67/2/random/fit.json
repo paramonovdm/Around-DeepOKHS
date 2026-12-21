@@ -1,0 +1,10 @@
+{
+  "case": "linear",
+  "seed": 67,
+  "rank": 2,
+  "rule": "random",
+  "iteration": 70,
+  "validation": 3.0379431860075557e-07,
+  "candidates": 3,
+  "seconds": 2.8129669229965657
+}

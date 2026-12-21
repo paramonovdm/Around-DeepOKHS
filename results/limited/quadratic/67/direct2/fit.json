@@ -1,0 +1,15 @@
+{
+  "case": "quadratic",
+  "seed": 67,
+  "variant": "direct2",
+  "rank": 2,
+  "full_rank": 6,
+  "iteration": 75,
+  "validation": 0.0002979160151407032,
+  "start": 0.0022409416244699347,
+  "ids": [
+    4,
+    5
+  ],
+  "anchor": 1.0
+}

@@ -1,0 +1,11 @@
+{
+  "case": "stuart_landau",
+  "seed": 109,
+  "method": "free",
+  "rank": 22,
+  "candidates": 91,
+  "iteration": 80,
+  "validation": 0.001947462569408621,
+  "mandatory": [],
+  "seconds": 8.787032868014649
+}

@@ -1,0 +1,14 @@
+{
+  "case": "van_der_pol",
+  "seed": 109,
+  "method": "common",
+  "rank": 10,
+  "candidates": 4,
+  "iteration": 80,
+  "validation": 0.02418822454486015,
+  "mandatory": [
+    4,
+    5
+  ],
+  "seconds": 5.190929614997003
+}

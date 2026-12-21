@@ -1,0 +1,10 @@
+{
+  "case": "stuart_landau",
+  "seed": 41,
+  "rank": 4,
+  "rule": "maps",
+  "iteration": 45,
+  "validation": 0.0031357510679376763,
+  "candidates": 170,
+  "seconds": 12.345435216993792
+}

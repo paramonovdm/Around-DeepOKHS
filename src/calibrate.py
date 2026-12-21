@@ -66,23 +66,33 @@ def prepare(case,seed):
                 original=old,best=old,initial_score=original,score=original)
 
 
-def search(d,degree):
+def search(d,degree, *, polynomial_only=False, collect=None, svd_rtol=1e-7):
+    """Optionally collect all candidates for paired dictionary comparisons."""
+    if polynomial_only and degree == 0:
+        raise ValueError('A polynomial dictionary requires positive degree')
     model,x = d['model'],d['x']
     lo,hi = x.min(axis=(0,1)),x.max(axis=(0,1))
     spec = dict(degree=degree,center=(hi+lo)/2,scale=np.maximum((hi-lo)/2,1e-10))
     z = raw_features(x,model,spec)
+    nodes_z = raw_features(d['nodes'],model,spec)
+    if polynomial_only:
+        # Exclude the encoder before whitening and before fitting W.
+        z, nodes_z = z[..., :-6], nodes_z[..., :-6]
     flat = z.reshape(-1,z.shape[-1])
     # Whiten by the training snapshot metric. Integral residuals in arbitrary
     # encoder coordinates would otherwise depend on feature scale.
     _,s,vh = np.linalg.svd(flat,full_matrices=False)
-    keep = s>s[0]*1e-7
+    keep = s>s[0]*svd_rtol
     basis = vh[keep].T*(np.sqrt(len(flat))/s[keep])
     basis = basis[:,:min(28,basis.shape[1])]
-    h = np.einsum('beqa,eq->bea',raw_features(d['nodes'],model,spec),d['w'],optimize=True)
+    h = np.einsum('beqa,eq->bea',nodes_z,d['w'],optimize=True)
     delta = z[:,d['ends']]-z[:,:1]
     h = h.reshape(-1,h.shape[-1])@basis
     y = delta.reshape(-1,delta.shape[-1])@basis
     flat = flat@basis
+    if polynomial_only:
+        # Keep the existing inference interface, with zero neural contribution.
+        basis = np.pad(basis, ((0,6),(0,0)))
     records = []
     for rank in sorted({min(k,basis.shape[1]) for k in [3,6,10,16,22,28]}):
         u,sv,vt = np.linalg.svd(h[:,:rank],full_matrices=False)
@@ -98,6 +108,8 @@ def search(d,degree):
             except (ArithmeticError,np.linalg.LinAlgError,ValueError):
                 score = float('inf')
             records.append((candidate['label'],score))
+            if collect is not None and np.isfinite(score):
+                collect.append((score,candidate))
             if score<d['score']:
                 d.update(best=candidate,score=score)
     return records

@@ -1,0 +1,15 @@
+{
+  "case": "linear",
+  "seed": 41,
+  "variant": "direct2",
+  "rank": 2,
+  "full_rank": 3,
+  "iteration": 25,
+  "validation": 1.160101471994175e-15,
+  "start": 1.989960459745622e-11,
+  "ids": [
+    1,
+    2
+  ],
+  "anchor": 1.0
+}

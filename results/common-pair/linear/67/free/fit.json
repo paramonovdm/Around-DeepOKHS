@@ -1,0 +1,11 @@
+{
+  "case": "linear",
+  "seed": 67,
+  "method": "free",
+  "rank": 6,
+  "candidates": 7,
+  "iteration": 0,
+  "validation": 1.7493087745381343e-11,
+  "mandatory": [],
+  "seconds": 1.3471231430012267
+}

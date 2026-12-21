@@ -1,0 +1,14 @@
+{
+  "case": "pendulum",
+  "seed": 67,
+  "variant": "joint2",
+  "rank": 2,
+  "full_rank": 16,
+  "iteration": 5,
+  "validation": 0.003214407196317242,
+  "start": 0.012694870430851928,
+  "ids": [
+    8
+  ],
+  "anchor": 1.0
+}

@@ -1,0 +1,10 @@
+{
+  "case": "lotka",
+  "seed": 67,
+  "rank": 4,
+  "rule": "random",
+  "iteration": 80,
+  "validation": 0.7675877874372344,
+  "candidates": 28,
+  "seconds": 6.343329866998829
+}

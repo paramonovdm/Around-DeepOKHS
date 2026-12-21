@@ -1,0 +1,14 @@
+{
+  "case": "quadratic",
+  "seed": 41,
+  "variant": "joint2",
+  "rank": 2,
+  "full_rank": 9,
+  "iteration": 80,
+  "validation": 0.00013992190655313098,
+  "start": 0.044737030792473084,
+  "ids": [
+    3
+  ],
+  "anchor": 100.0
+}

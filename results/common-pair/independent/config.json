@@ -1,0 +1,37 @@
+{
+  "run": "independent",
+  "systems": [
+    "linear",
+    "logistic",
+    "quadratic",
+    "lotka",
+    "pendulum",
+    "van_der_pol",
+    "stuart_landau"
+  ],
+  "seeds": [
+    83,
+    97,
+    109
+  ],
+  "epochs": 80,
+  "report": 5,
+  "train": 48,
+  "val": 16,
+  "test": 24,
+  "order": 12,
+  "ends": 16,
+  "latent": 6,
+  "width": 24,
+  "batch": 16,
+  "bandwidth_scales": [
+    1.0,
+    4.0,
+    16.0,
+    64.0
+  ],
+  "refit_w": false,
+  "lr": 0.002,
+  "q": 0.8,
+  "device": "cpu"
+}

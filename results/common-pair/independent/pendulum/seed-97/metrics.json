@@ -1,0 +1,18 @@
+{
+  "system": "pendulum",
+  "seed": 97,
+  "best_epoch": 15,
+  "validation_mse": 0.01382919623380626,
+  "mse": {
+    "Kernel DMD": 0.005851127703292038,
+    "OKHS": 0.005150946052600071,
+    "Deep OKHS": 0.042151279413576215
+  },
+  "paper": {
+    "Kernel DMD": 11.897,
+    "OKHS": 1.3266,
+    "Deep OKHS": 0.63557
+  },
+  "reference_refinement_max_abs": 0.00013209162439453692,
+  "elapsed_s": 5.693879424012266
+}

@@ -1,0 +1,24 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+1/21 ('linear', 67) elapsed 0.1s ETA 1.0s
+2/21 ('logistic', 67) elapsed 0.1s ETA 0.5s
+3/21 ('logistic', 53) elapsed 0.1s ETA 0.3s
+4/21 ('quadratic', 41) elapsed 0.1s ETA 0.2s
+5/21 ('logistic', 41) elapsed 0.1s ETA 0.2s
+6/21 ('quadratic', 67) elapsed 0.1s ETA 0.1s
+7/21 ('quadratic', 53) elapsed 0.1s ETA 0.1s
+8/21 ('lotka', 53) elapsed 0.1s ETA 0.1s
+9/21 ('lotka', 41) elapsed 0.1s ETA 0.1s
+10/21 ('lotka', 67) elapsed 0.1s ETA 0.1s
+11/21 ('pendulum', 41) elapsed 0.1s ETA 0.0s
+12/21 ('linear', 53) elapsed 0.1s ETA 0.0s
+13/21 ('van_der_pol', 53) elapsed 29.0s ETA 17.8s
+14/21 ('van_der_pol', 67) elapsed 29.0s ETA 14.5s
+15/21 ('stuart_landau', 41) elapsed 29.0s ETA 11.6s
+16/21 ('stuart_landau', 53) elapsed 29.0s ETA 9.1s
+17/21 ('stuart_landau', 67) elapsed 29.0s ETA 6.8s
+18/21 ('van_der_pol', 41) elapsed 29.7s ETA 5.0s
+19/21 ('linear', 41) elapsed 32.7s ETA 3.4s
+20/21 ('pendulum', 67) elapsed 33.1s ETA 1.7s
+21/21 ('pendulum', 53) elapsed 37.8s ETA 0.0s
+Distinct optimizations: 182

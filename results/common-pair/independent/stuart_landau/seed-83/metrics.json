@@ -1,0 +1,18 @@
+{
+  "system": "stuart_landau",
+  "seed": 83,
+  "best_epoch": 1,
+  "validation_mse": 0.28184501913403537,
+  "mse": {
+    "Kernel DMD": 0.012118788354970583,
+    "OKHS": 0.08419982175561547,
+    "Deep OKHS": 0.3024820793907755
+  },
+  "paper": {
+    "Kernel DMD": 3.2608,
+    "OKHS": 21.441,
+    "Deep OKHS": 2.8504
+  },
+  "reference_refinement_max_abs": 0.0003645959679507982,
+  "elapsed_s": 5.356063874001848
+}

@@ -1,0 +1,14 @@
+{
+  "case": "stuart_landau",
+  "seed": 41,
+  "variant": "maps2",
+  "rank": 2,
+  "full_rank": 27,
+  "iteration": 5,
+  "validation": 0.008874016294091909,
+  "start": 0.008899015977744276,
+  "ids": [
+    21
+  ],
+  "anchor": 1e-06
+}

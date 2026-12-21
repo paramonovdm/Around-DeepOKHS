@@ -1,0 +1,8 @@
+{
+  "case": "linear",
+  "seed": 109,
+  "variant": "joint",
+  "iteration": 5,
+  "validation": 1.264255978283819e-12,
+  "stopped": "Nonfinite training objective"
+}

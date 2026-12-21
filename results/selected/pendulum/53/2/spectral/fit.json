@@ -1,0 +1,10 @@
+{
+  "case": "pendulum",
+  "seed": 53,
+  "rank": 2,
+  "rule": "spectral",
+  "iteration": 0,
+  "validation": 0.19126150304385012,
+  "candidates": 11,
+  "seconds": 2.007649166014744
+}

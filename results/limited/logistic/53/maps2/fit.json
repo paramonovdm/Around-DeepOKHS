@@ -1,0 +1,14 @@
+{
+  "case": "logistic",
+  "seed": 53,
+  "variant": "maps2",
+  "rank": 2,
+  "full_rank": 6,
+  "iteration": 15,
+  "validation": 0.0015157292784423345,
+  "start": 0.005181506223821816,
+  "ids": [
+    2
+  ],
+  "anchor": 100.0
+}

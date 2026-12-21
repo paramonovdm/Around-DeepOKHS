@@ -1,0 +1,14 @@
+{
+  "case": "quadratic",
+  "seed": 41,
+  "variant": "maps2",
+  "rank": 2,
+  "full_rank": 9,
+  "iteration": 50,
+  "validation": 0.021464266788165872,
+  "start": 0.044737030792473084,
+  "ids": [
+    3
+  ],
+  "anchor": 100.0
+}

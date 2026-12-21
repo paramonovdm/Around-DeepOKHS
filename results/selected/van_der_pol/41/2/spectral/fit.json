@@ -1,0 +1,10 @@
+{
+  "case": "van_der_pol",
+  "seed": 41,
+  "rank": 2,
+  "rule": "spectral",
+  "iteration": 80,
+  "validation": 0.6966083671402808,
+  "candidates": 15,
+  "seconds": 7.257024331978755
+}

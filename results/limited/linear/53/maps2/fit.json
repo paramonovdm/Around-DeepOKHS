@@ -1,0 +1,15 @@
+{
+  "case": "linear",
+  "seed": 53,
+  "variant": "maps2",
+  "rank": 2,
+  "full_rank": 3,
+  "iteration": 80,
+  "validation": 7.456603948476665e-12,
+  "start": 1.5545409825835675e-10,
+  "ids": [
+    1,
+    2
+  ],
+  "anchor": 1e-06
+}

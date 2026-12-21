@@ -11,8 +11,8 @@ def main(folder):
     rows = np.genfromtxt(folder/'scores.csv',names=True,delimiter=',',dtype=None,encoding='utf8')
     rng = np.random.default_rng(715)
     bootstrap = rng.integers(0,len(SEEDS),(10000,len(SEEDS)))
-    lines = ['# Нелинейные наблюдаемые и предпочтение медленных мод','',
-             'Медианы 12 парных повторов, тестовые начальные условия не использованы при выборе шага.','',
+    lines = ['# Помогает ли нейросети предпочтение медленных мод?','',
+             'Сравните нейросеть без предпочтения (mlp-closure) и со штрафом за быстрое затухание (mlp-slow). Ориентир true-slow использует известные медленные функции. Меньший угол означает более близкое пространство, меньшая MSE — лучший прогноз. Приведены медианы 12 повторов. Веса выбирали по валидации.','',
              '| Метод | Дальняя MSE | Ближняя MSE | MSE быстрого выхода | Угол, ° | Ошибка λ |',
              '|---|---:|---:|---:|---:|---:|']
     series = {}
@@ -34,7 +34,7 @@ def main(folder):
         a,b = series['mlp-closure'][metric],series['mlp-slow'][metric]
         effect = b/a if metric=='late' else b-a
         lo,hi = np.percentile(np.median(effect[bootstrap],axis=1),[2.5,97.5])
-        lines += ['',f'{metric}, парная медиана (отношение для MSE, разность в градусах для угла) {np.median(effect):.5g}, 95% интервал [{lo:.5g}, {hi:.5g}]. Улучшение в {sum(b<a)}/12 повторах.']
+        lines += ['',f'{"Отношение дальних MSE (mlp-slow / mlp-closure)" if metric=="late" else "Изменение угла, ° (mlp-slow − mlp-closure)"}. Медиана {np.median(effect):.5g}, 95%-й интервал [{lo:.5g}, {hi:.5g}]. Улучшение в {sum(b<a)} из 12 повторов.']
         for x,y in zip(a,b):
             ax.plot([0,1],[x,y],'-o',alpha=.55,ms=3)
         ax.set_xticks([0,1],['Базовая MLP','MLP + предпочтение'])
