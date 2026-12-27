@@ -1,0 +1,9 @@
+{
+  "encoder_epoch": 30,
+  "dictionary": "d3-r3-reg1e-10",
+  "rank": 3,
+  "joint_step": 10,
+  "stopped": null,
+  "validation_mse": 0.3723111150137274,
+  "seconds": 3.2718388930079527
+}

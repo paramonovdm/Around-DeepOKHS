@@ -1,0 +1,9 @@
+{
+  "encoder_epoch": 55,
+  "dictionary": "original",
+  "rank": 6,
+  "joint_step": 15,
+  "stopped": null,
+  "validation_mse": 0.09458405863306317,
+  "seconds": 4.764271174033638
+}

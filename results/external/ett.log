@@ -1,0 +1,10 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+ETTh1 96 [0.89841894 0.67231989]
+ETTh1 192 [1.17152533 0.78434506]
+ETTh1 336 [1.67555469 0.95027519]
+ETTh1 720 [2.93549191 1.28753216]
+ETTh2 96 [1.57588088 0.88763856]
+ETTh2 192 [9.75159572 1.93083351]
+ETTh2 336 [207.17262186   6.4591064 ]
+ETTh2 720 [2.01550238e+06 3.30200090e+02]

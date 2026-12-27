@@ -110,6 +110,39 @@ def run_case(name, seed, a, root):
         return forecast(mat,linear,f0,test[:,prefix],time,prefix,a.q,discrete)
     predictions = [baseline(dmd,True),baseline(okhs,False)]
 
+    model,deep,_,best_epoch,best = train_encoder(
+        train,val,time,prefix,a,out,name,seed,start,plots=True,progress_root=root)
+    def mse(pred,data):
+        return float(np.mean((pred[:,~prefix]-data[:,~prefix])**2))
+    pred,g,linear = deep(test)
+    predictions.append(pred)
+    np.savez_compressed(out/'forecasts.npz',predictions=predictions,methods=METHODS,
+                        gram=g,readout=linear,W=model.W.detach().cpu().numpy(),prefix=prefix)
+    scores = [mse(p,test) for p in predictions]
+    metrics = dict(system=name,seed=seed,best_epoch=best_epoch,validation_mse=best,
+                   mse=dict(zip(METHODS,scores)),paper=dict(zip(METHODS,PAPER[name])),
+                   reference_refinement_max_abs=reference_delta,elapsed_s=monotonic()-start)
+    json_file(out/'metrics.json',metrics)
+    fig,axes = plt.subplots(dim,1,squeeze=False,figsize=(7,3*dim))
+    for d in range(dim):
+        ax = axes[d,0]
+        ax.plot(time,test[0,:,d],'k--',label='reference')
+        for label,p in zip(METHODS,predictions):
+            ax.plot(time[~prefix],p[0,~prefix,d],label=label)
+        ax.axvline(cut,color='0.5',ls=':')
+        ax.set(xlabel='Time',ylabel=f'x{d+1}',title=name)
+        ax.legend()
+    save_plot(fig,out/'forecast.png')
+    return metrics
+
+
+
+def train_encoder(train,val,time,prefix,a,out,name,seed,start,*,plots=False,progress_root=None):
+    """Shared Deep OKHS pretraining. Only training and validation data enter selection."""
+    device,dim = a.device,train.shape[-1]
+    root = out.parent if progress_root is None else progress_root
+    def tensor(x):
+        return torch.as_tensor(x, device=device)
     endpoints = np.linspace(1,len(time)-1,a.ends).round().astype(int)
     nodes, weights = quadrature(train,time,time[endpoints],a.q,a.order,device)
     target = tensor(train[:,endpoints])
@@ -127,14 +160,16 @@ def run_case(name, seed, a, root):
         z = model.encoder(tensor(train))
         h = torch.einsum('bqd,q->bd',model.encoder(nodes[:,-1]),weights[-1])
         moment = torch.einsum('bqd,q->bd',nodes[:,-1],weights[-1])
-        g = gram(lambda i,j: h[i] @ h[j].T,len(train),device)
-        normalizer = g.diag().mean().sqrt().clamp_min(1e-10)
+        # Large external datasets only need the diagonal, not a quadratic matrix.
+        g = gram(lambda i,j: h[i] @ h[j].T,len(train),device) if plots or len(train)<=512 else None
+        diagonal = g.diag() if g is not None else h.square().sum(1)
+        normalizer = diagonal.mean().sqrt().clamp_min(1e-10)
         design = torch.cat([z.flatten(0,1), h/normalizer])
         output = torch.cat([tensor(train).flatten(0,1), moment/normalizer])
         linear = read(design.cpu().numpy(),output.cpu().numpy())
         f0 = model.encoder(tensor(data[:,0])).cpu().numpy()
         pred = forecast(model.W.detach().T.cpu().numpy(),linear,f0,data[:,prefix],time,prefix,a.q)
-        return pred, g.cpu().numpy(),linear
+        return pred, None if g is None else g.cpu().numpy(),linear
 
     def mse(pred,data):
         return float(np.mean((pred[:,~prefix]-data[:,~prefix])**2))
@@ -177,33 +212,17 @@ def run_case(name, seed, a, root):
                 state = copy.deepcopy(model.state_dict())
                 torch.save(state,out/'best.tmp')
                 os.replace(out/'best.tmp',out/'best.pt')
-            plot_training(rows,out)
+            if plots:
+                plot_training(rows,out)
             elapsed = monotonic()-start
             msg = f'{name} seed={seed} {epoch}/{a.epochs} elapsed={elapsed:.1f}s ETA~{elapsed*(a.epochs/epoch-1):.1f}s val={score:.3g}'
             print(msg,flush=True)
             with (root/'progress.log').open('a') as log:
                 log.write(msg+'\n')
+    if not np.isfinite(best):
+        raise ArithmeticError('No finite validation forecast during pretraining')
     model.load_state_dict(state)
-    pred,g,linear = deep(test)
-    predictions.append(pred)
-    np.savez_compressed(out/'forecasts.npz',predictions=predictions,methods=METHODS,
-                        gram=g,readout=linear,W=model.W.detach().cpu().numpy(),prefix=prefix)
-    scores = [mse(p,test) for p in predictions]
-    metrics = dict(system=name,seed=seed,best_epoch=best_epoch,validation_mse=best,
-                   mse=dict(zip(METHODS,scores)),paper=dict(zip(METHODS,PAPER[name])),
-                   reference_refinement_max_abs=reference_delta,elapsed_s=monotonic()-start)
-    json_file(out/'metrics.json',metrics)
-    fig,axes = plt.subplots(dim,1,squeeze=False,figsize=(7,3*dim))
-    for d in range(dim):
-        ax = axes[d,0]
-        ax.plot(time,test[0,:,d],'k--',label='reference')
-        for label,p in zip(METHODS,predictions):
-            ax.plot(time[~prefix],p[0,~prefix,d],label=label)
-        ax.axvline(cut,color='0.5',ls=':')
-        ax.set(xlabel='Time',ylabel=f'x{d+1}',title=name)
-        ax.legend()
-    save_plot(fig,out/'forecast.png')
-    return metrics
+    return model,deep,rows,best_epoch,best
 
 
 def main():

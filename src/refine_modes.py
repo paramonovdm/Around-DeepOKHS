@@ -10,8 +10,8 @@ from calibrate import CASES, SEEDS, Q, ROOT, prepare, raw_features, mse, predict
 from run import Model
 
 
-def evolution(matrix,t):
-    return modal_transfer(matrix, np.eye(len(matrix)), t, Q)
+def evolution(matrix,t,q=Q):
+    return modal_transfer(matrix, np.eye(len(matrix)), t, q)
 
 
 def fit_amplitude(evolution, readout, targets, prior, strength):

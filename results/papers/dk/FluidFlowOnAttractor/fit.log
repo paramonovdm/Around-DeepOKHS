@@ -1,0 +1,35 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+QR 192/15000 ETA 35.4s
+QR 2112/15000 ETA 22.7s
+QR 4032/15000 ETA 18.9s
+QR 5952/15000 ETA 15.3s
+QR 7872/15000 ETA 12.0s
+QR 9792/15000 ETA 8.8s
+QR 11712/15000 ETA 5.5s
+QR 13632/15000 ETA 2.3s
+QR 15000/15000 ETA 0.0s
+degree 0/5 best d0-r6-reg1e-10 val 0.000228154 ETA 2.7s
+degree 1/5 best d1-r10-reg1e-06 val 0.000182354 ETA 2.9s
+degree 2/5 best d2-r16-reg1e-06 val 0.000128182 ETA 2.8s
+degree 3/5 best d3-r26-reg1e-10 val 1.16389e-05 ETA 2.8s
+degree 4/5 best d4-r28-reg1e-06 val 2.48735e-06 ETA 1.7s
+degree 5/5 best d4-r28-reg1e-06 val 2.48735e-06 ETA 0.0s
+calibrated 31 4.241621190636768e-07
+joint 0/80 elapsed 0.0s ETA ... val 4.2416212e-07
+joint 5/80 elapsed 15.7s ETA 234.8s val 4.2167803e-07
+joint 10/80 elapsed 31.4s ETA 219.9s val 4.2123129e-07
+joint 15/80 elapsed 46.9s ETA 203.3s val 4.2124903e-07
+joint 20/80 elapsed 62.8s ETA 188.3s val 4.2117253e-07
+joint 25/80 elapsed 79.9s ETA 175.8s val 4.2112898e-07
+joint 30/80 elapsed 98.1s ETA 163.4s val 4.2101695e-07
+joint 35/80 elapsed 115.3s ETA 148.2s val 4.2095017e-07
+joint 40/80 elapsed 132.5s ETA 132.5s val 4.2084233e-07
+joint 45/80 elapsed 148.5s ETA 115.5s val 4.208145e-07
+joint 50/80 elapsed 172.3s ETA 103.4s val 4.2079556e-07
+joint 55/80 elapsed 214.9s ETA 97.7s val 4.2079093e-07
+joint 60/80 elapsed 258.0s ETA 86.0s val 4.2079395e-07
+joint 65/80 elapsed 304.2s ETA 70.2s val 4.208131e-07
+joint 70/80 elapsed 344.4s ETA 49.2s val 4.207755e-07
+joint 75/80 elapsed 374.8s ETA 25.0s val 4.2075413e-07
+joint 80/80 elapsed 391.7s ETA 0.0s val 4.2075752e-07

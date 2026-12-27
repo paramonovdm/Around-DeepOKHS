@@ -1,0 +1,4 @@
+task,model,time_input,mean,std
+Reconstruction,Deep OKHS,False,7.595281332091231e-07,1.29052046708086e-06
+Extrapolation,Deep OKHS,False,3.5964940411973937e-05,3.5436386666371486e-05
+Independent,Deep OKHS,False,3.399886380831626e-05,2.8507482199499232e-05

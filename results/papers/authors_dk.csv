@@ -1,0 +1,5 @@
+dataset,notebook,cell_zero_based,test_size,dimension,loss2,recon_lam,mse
+DiscreteSpectrumExample,BestModel-DiscreteSpectrumExample.ipynb,64,500,2,4.6744e-08,0.1,4.6743999999999996e-07
+Pendulum,BestModel-Pendulum.ipynb,73,500,2,2.8859e-08,0.001,2.8859e-05
+FluidFlowOnAttractor,BestModel-FluidFlowOnAttractor.ipynb,74,5000,2,2.3114e-07,0.1,2.3113999999999996e-06
+FluidFlowBox,BestModel-FluidFlowBox.ipynb,84,5000,3,9.3035e-07,0.1,9.3035e-06

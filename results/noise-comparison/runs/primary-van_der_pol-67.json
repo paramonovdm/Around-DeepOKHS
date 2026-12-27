@@ -1,0 +1,12 @@
+{
+  "ridge": {
+    "ridge": 1e-08,
+    "width_factor": 0.0,
+    "validation_nmse": 0.011247373545233719
+  },
+  "RBF": {
+    "ridge": 0.0001,
+    "width_factor": 0.5,
+    "validation_nmse": 0.012275431855302667
+  }
+}

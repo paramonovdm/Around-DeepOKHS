@@ -1,0 +1,40 @@
+external seed=8 1/80 elapsed=0.0s ETA~0.8s val=3.62e-06
+external seed=8 5/80 elapsed=0.0s ETA~0.6s val=4.75e-06
+external seed=8 10/80 elapsed=0.1s ETA~0.5s val=3.39e-06
+external seed=8 15/80 elapsed=0.1s ETA~0.5s val=3.74e-06
+external seed=8 20/80 elapsed=0.1s ETA~0.4s val=3.16e-06
+external seed=8 25/80 elapsed=0.2s ETA~0.4s val=7.96e-06
+external seed=8 30/80 elapsed=0.2s ETA~0.4s val=3.21e-06
+external seed=8 35/80 elapsed=0.3s ETA~0.3s val=3.16e-06
+external seed=8 40/80 elapsed=0.3s ETA~0.3s val=3.19e-06
+external seed=8 45/80 elapsed=0.3s ETA~0.2s val=3.2e-06
+external seed=8 50/80 elapsed=0.4s ETA~0.2s val=3.18e-06
+external seed=8 55/80 elapsed=0.4s ETA~0.2s val=3.23e-06
+external seed=8 60/80 elapsed=0.5s ETA~0.2s val=3.22e-06
+external seed=8 65/80 elapsed=0.5s ETA~0.1s val=3.22e-06
+external seed=8 70/80 elapsed=0.6s ETA~0.1s val=3.21e-06
+external seed=8 75/80 elapsed=0.6s ETA~0.0s val=3.21e-06
+external seed=8 80/80 elapsed=0.7s ETA~0.0s val=3.21e-06
+dictionary 1/6 ETA~0.0s best=d0-r6-reg1e-10 val=3.0263e-06
+dictionary 2/6 ETA~0.0s best=d1-r8-reg1e-10 val=2.9989e-06
+dictionary 3/6 ETA~0.0s best=d1-r8-reg1e-10 val=2.9989e-06
+dictionary 4/6 ETA~0.0s best=d1-r8-reg1e-10 val=2.9989e-06
+dictionary 5/6 ETA~0.0s best=d4-r9-reg1e-10 val=2.9657e-06
+dictionary 6/6 ETA~0.0s best=d4-r9-reg1e-10 val=2.9657e-06
+joint 0/80 elapsed=0.0s ETA~... val=8.6443e-08
+joint 5/80 elapsed=0.1s ETA~1.0s val=4.5565e-08
+joint 10/80 elapsed=0.1s ETA~1.0s val=2.672e-08
+joint 15/80 elapsed=0.2s ETA~1.0s val=8.1698e-09
+joint 20/80 elapsed=0.3s ETA~0.9s val=3.1485e-09
+joint 25/80 elapsed=0.4s ETA~0.8s val=2.375e-09
+joint 30/80 elapsed=0.4s ETA~0.7s val=2.2694e-09
+joint 35/80 elapsed=0.5s ETA~0.6s val=2.2051e-09
+joint 40/80 elapsed=0.6s ETA~0.6s val=1.6241e-09
+joint 45/80 elapsed=0.7s ETA~0.5s val=9.8866e-10
+joint 50/80 elapsed=0.7s ETA~0.4s val=8.637e-10
+joint 55/80 elapsed=0.8s ETA~0.4s val=7.7544e-10
+joint 60/80 elapsed=0.9s ETA~0.3s val=7.7512e-10
+joint 65/80 elapsed=1.0s ETA~0.2s val=7.7508e-10
+joint 70/80 elapsed=1.0s ETA~0.1s val=7.7507e-10
+joint 75/80 elapsed=1.1s ETA~0.1s val=7.7507e-10
+joint 80/80 elapsed=1.2s ETA~0.0s val=7.7506e-10

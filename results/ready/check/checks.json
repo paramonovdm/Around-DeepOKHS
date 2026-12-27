@@ -1,0 +1,7 @@
+{
+  "oscillator_mse": 8.106255055183027e-18,
+  "oscillator_persistence": 0.4989019396318436,
+  "lotka_mse": 2.4652251533038284e-06,
+  "lotka_archive_mse": 2.465225151368467e-06,
+  "lotka_max_absolute_difference": 1.658762016631954e-10
+}

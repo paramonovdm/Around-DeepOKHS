@@ -1,0 +1,40 @@
+external seed=41 1/80 elapsed=0.0s ETA~1.4s val=0.0188
+external seed=41 5/80 elapsed=0.1s ETA~1.1s val=0.0154
+external seed=41 10/80 elapsed=0.1s ETA~0.9s val=0.017
+external seed=41 15/80 elapsed=0.2s ETA~0.9s val=0.0201
+external seed=41 20/80 elapsed=0.3s ETA~0.8s val=0.0133
+external seed=41 25/80 elapsed=0.4s ETA~0.8s val=0.0196
+external seed=41 30/80 elapsed=0.4s ETA~0.7s val=0.0257
+external seed=41 35/80 elapsed=0.5s ETA~0.6s val=0.0166
+external seed=41 40/80 elapsed=0.6s ETA~0.6s val=0.0161
+external seed=41 45/80 elapsed=0.7s ETA~0.6s val=0.0197
+external seed=41 50/80 elapsed=0.8s ETA~0.5s val=0.0176
+external seed=41 55/80 elapsed=0.9s ETA~0.4s val=0.0259
+external seed=41 60/80 elapsed=1.1s ETA~0.4s val=0.0263
+external seed=41 65/80 elapsed=1.2s ETA~0.3s val=0.029
+external seed=41 70/80 elapsed=1.4s ETA~0.2s val=0.0283
+external seed=41 75/80 elapsed=1.5s ETA~0.1s val=0.0208
+external seed=41 80/80 elapsed=1.5s ETA~0.0s val=0.0186
+dictionary 1/6 ETA~0.2s best=original val=0.013272
+dictionary 2/6 ETA~0.2s best=d1-r9-reg1e-10 val=0.0085217
+dictionary 3/6 ETA~0.1s best=d2-r12-reg0.001 val=0.0036324
+dictionary 4/6 ETA~0.1s best=d3-r16-reg1e-06 val=0.00040363
+dictionary 5/6 ETA~0.1s best=d3-r16-reg1e-06 val=0.00040363
+dictionary 6/6 ETA~0.0s best=d3-r16-reg1e-06 val=0.00040363
+joint 0/80 elapsed=0.0s ETA~... val=1.0463e-05
+joint 5/80 elapsed=0.2s ETA~2.6s val=1.169e-05
+joint 10/80 elapsed=0.3s ETA~2.2s val=1.4046e-05
+joint 15/80 elapsed=0.4s ETA~1.9s val=9.4292e-06
+joint 20/80 elapsed=0.6s ETA~1.8s val=8.5601e-06
+joint 25/80 elapsed=0.8s ETA~1.8s val=7.8019e-06
+joint 30/80 elapsed=1.0s ETA~1.7s val=8.2572e-06
+joint 35/80 elapsed=1.2s ETA~1.5s val=7.8125e-06
+joint 40/80 elapsed=1.3s ETA~1.3s val=7.4144e-06
+joint 45/80 elapsed=1.4s ETA~1.1s val=7.2416e-06
+joint 50/80 elapsed=1.6s ETA~0.9s val=7.2097e-06
+joint 55/80 elapsed=1.7s ETA~0.8s val=6.9793e-06
+joint 60/80 elapsed=1.9s ETA~0.6s val=7.1026e-06
+joint 65/80 elapsed=2.1s ETA~0.5s val=6.8814e-06
+joint 70/80 elapsed=2.2s ETA~0.3s val=6.9143e-06
+joint 75/80 elapsed=2.3s ETA~0.2s val=6.6912e-06
+joint 80/80 elapsed=2.5s ETA~0.0s val=6.4148e-06

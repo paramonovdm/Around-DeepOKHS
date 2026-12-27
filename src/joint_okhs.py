@@ -45,6 +45,8 @@ class FractionalFlow(torch.autograd.Function):
 
 
 def flow(matrix, times, q=Q):
+    if q == 1:
+        return torch.matrix_exp(times[:,None,None]*matrix)
     return FractionalFlow.apply(matrix, times, q)
 
 
@@ -66,8 +68,9 @@ def calibrated_model(case, seed):
 class JointModel(nn.Module):
     """Keep the calibrated basis and update the neural encoder inside it."""
 
-    def __init__(self, net, spec, params):
+    def __init__(self, net, spec, params, q=Q):
         super().__init__()
+        self.q = q
         self.spec = spec
         self.net = net.requires_grad_(False)
         self.register_buffer('basis', torch.from_numpy(spec['basis']))
@@ -98,7 +101,7 @@ class JointModel(nn.Module):
                 or times[0] != 0 or not torch.all(torch.diff(times) > 0)
                 or not torch.isfinite(observed).all() or not torch.isfinite(times).all()):
             raise ValueError('Expected a finite prefix and increasing times from zero')
-        transfer = flow(self.matrix, times) @ self.readout
+        transfer = flow(self.matrix, times, self.q) @ self.readout
         prior = self.encode(observed[:,0]) @ self.initial_map
         design = transfer[:observed.shape[1]].transpose(1,2).reshape(-1,len(self.matrix))
         residual = observed.flatten(1) - prior @ design.T
@@ -115,7 +118,7 @@ class TrainingBatch:
         self.n = int(np.sum(times <= cut+1e-12))
         ends = np.linspace(1,len(times)-1,16).round().astype(int)
         self.target = self.x[:,ends]
-        self.nodes, self.weights = quadrature(x,times,times[ends],Q,12,'cpu')
+        self.nodes, self.weights = quadrature(x,times,times[ends],getattr(model,'q',Q),12,'cpu')
 
         self.fixed_nodes = model.polynomials(self.nodes)
         self.fixed_target = model.polynomials(self.target)
@@ -124,7 +127,7 @@ class TrainingBatch:
         forecast = self.x.new_zeros(())
         if variant == 'initial':
             prior = model.encode(self.x[:,0]) @ model.initial_map
-            transfer = flow(model.matrix, self.times[self.n:]) @ model.readout
+            transfer = flow(model.matrix, self.times[self.n:],getattr(model,'q',Q)) @ model.readout
             prediction = torch.einsum('bi,tij->btj',prior,transfer)
             forecast = (prediction-self.x[:,self.n:]).square().mean()
         elif variant != 'closure':

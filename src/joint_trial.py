@@ -35,9 +35,12 @@ def train_one(job):
     fit_joint(model, x, valid, t, case, seed, variant, out, steps)
 
 
-def fit_joint(model, x, valid, t, case, seed, variant, out, steps=80):
-    """Fit a supplied calibrated model, including optional reduced coordinates."""
-    batch = TrainingBatch(x, t, CASES[case][1], model)
+def fit_joint(model, x, valid, t, case, seed, variant, out, steps=80, *, known=None, progress=False):
+    """Fit a calibrated model on a named system or a supplied observation window."""
+    cut = CASES[case][1] if known is None else t[known-1]
+    batch = TrainingBatch(x, t, cut, model)
+    if known is not None:
+        batch.n = known
     val = torch.from_numpy(valid)
     for name, param in model.named_parameters():
         if name.startswith('net.'):
@@ -81,6 +84,10 @@ def fit_joint(model, x, valid, t, case, seed, variant, out, steps=80):
                 score = (pred[:,batch.n:]-val[:,batch.n:]).square().mean().item()
                 losses = batch.losses(model,objective).tolist()
             writer.writerow([iteration,*losses,score,monotonic()-begin])
+            if progress:
+                elapsed = monotonic()-begin
+                eta = f'{elapsed*(steps/iteration-1):.1f}s' if iteration else '...'
+                print(f'joint {iteration}/{steps} elapsed={elapsed:.1f}s ETA~{eta} val={score:.5g}',flush=True)
             if score < best:
                 best = score
                 selected = iteration

@@ -1,0 +1,17 @@
+DiscreteSpectrumExample seed=41 1/80 elapsed=3.2s ETA~255.4s val=0.000655
+DiscreteSpectrumExample seed=41 5/80 elapsed=8.6s ETA~128.4s val=0.000551
+DiscreteSpectrumExample seed=41 10/80 elapsed=15.2s ETA~106.2s val=6.91e-06
+DiscreteSpectrumExample seed=41 15/80 elapsed=21.8s ETA~94.3s val=4.09e-06
+DiscreteSpectrumExample seed=41 20/80 elapsed=28.1s ETA~84.4s val=1.21e-05
+DiscreteSpectrumExample seed=41 25/80 elapsed=35.7s ETA~78.4s val=9.27e-06
+DiscreteSpectrumExample seed=41 30/80 elapsed=42.5s ETA~70.8s val=5.17e-06
+DiscreteSpectrumExample seed=41 35/80 elapsed=49.2s ETA~63.3s val=4.79e-06
+DiscreteSpectrumExample seed=41 40/80 elapsed=55.4s ETA~55.4s val=1.76e-06
+DiscreteSpectrumExample seed=41 45/80 elapsed=61.7s ETA~48.0s val=1.86e-06
+DiscreteSpectrumExample seed=41 50/80 elapsed=68.1s ETA~40.9s val=1.42e-06
+DiscreteSpectrumExample seed=41 55/80 elapsed=74.3s ETA~33.8s val=1.63e-06
+DiscreteSpectrumExample seed=41 60/80 elapsed=80.7s ETA~26.9s val=3.54e-06
+DiscreteSpectrumExample seed=41 65/80 elapsed=87.2s ETA~20.1s val=2.93e-06
+DiscreteSpectrumExample seed=41 70/80 elapsed=96.6s ETA~13.8s val=3.92e-06
+DiscreteSpectrumExample seed=41 75/80 elapsed=106.6s ETA~7.1s val=7.6e-07
+DiscreteSpectrumExample seed=41 80/80 elapsed=117.3s ETA~0.0s val=6.61e-07

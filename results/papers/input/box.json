@@ -1,0 +1,98 @@
+{
+  "DiscreteSpectrumExample_train1_x.csv": [
+    "f_881509786940",
+    6240907
+  ],
+  "FluidFlowBox_test_x.csv": [
+    "f_881496257953",
+    26263314
+  ],
+  "DiscreteSpectrumExample_val_x.csv": [
+    "f_881509300639",
+    1785563
+  ],
+  "DiscreteSpectrumExample_train2_x.csv": [
+    "f_881509589136",
+    6236034
+  ],
+  "DiscreteSpectrumExample_train3_x.csv": [
+    "f_881509399510",
+    6236707
+  ],
+  "DiscreteSpectrumExample_test_x.csv": [
+    "f_881510572119",
+    890306
+  ],
+  "Pendulum_train1_x.csv": [
+    "f_881508728802",
+    6249410
+  ],
+  "Pendulum_val_x.csv": [
+    "f_881508564563",
+    1784545
+  ],
+  "Pendulum_train3_x.csv": [
+    "f_881509881059",
+    6248357
+  ],
+  "Pendulum_train2_x.csv": [
+    "f_881509427423",
+    6247435
+  ],
+  "Pendulum_test_x.csv": [
+    "f_881509922313",
+    891817
+  ],
+  "Pendulum_train5_x.csv": [
+    "f_881509815411",
+    6247024
+  ],
+  "Pendulum_train4_x.csv": [
+    "f_881509593079",
+    6243972
+  ],
+  "Pendulum_train6_x.csv": [
+    "f_881507255340",
+    6247504
+  ],
+  "FluidFlowOnAttractor_train3_x.csv": [
+    "f_881509602927",
+    31459970
+  ],
+  "FluidFlowOnAttractor_train2_x.csv": [
+    "f_881508936910",
+    31460341
+  ],
+  "FluidFlowOnAttractor_test_x.csv": [
+    "f_881509728324",
+    31460126
+  ],
+  "FluidFlowBox_train1_x.csv": [
+    "f_881508261525",
+    26266622
+  ],
+  "FluidFlowBox_train2_x.csv": [
+    "f_881509391078",
+    26263435
+  ],
+  "FluidFlowBox_val_x.csv": [
+    "f_881507483035",
+    26269940
+  ],
+  "FluidFlowBox_train3_x.csv": [
+    "f_881508917807",
+    26259119
+  ],
+  "FluidFlowOnAttractor_train1_x.csv": [
+    "f_881497154301",
+    31460267
+  ],
+  "FluidFlowBox_train4_x.csv": [
+    "f_881508855067",
+    26257852
+  ],
+  "FluidFlowOnAttractor_val_x.csv": [
+    "f_881506991639",
+    31460387
+  ]
+}

@@ -1,0 +1,17 @@
+external seed=41 1/80 elapsed=3.4s ETA~265.8s val=1.01
+external seed=41 5/80 elapsed=3.6s ETA~53.3s val=0.99
+external seed=41 10/80 elapsed=3.7s ETA~25.9s val=1.02
+external seed=41 15/80 elapsed=3.8s ETA~16.5s val=0.987
+external seed=41 20/80 elapsed=4.0s ETA~12.1s val=0.967
+external seed=41 25/80 elapsed=4.2s ETA~9.1s val=0.955
+external seed=41 30/80 elapsed=4.2s ETA~7.0s val=0.924
+external seed=41 35/80 elapsed=4.4s ETA~5.7s val=0.895
+external seed=41 40/80 elapsed=4.5s ETA~4.5s val=0.866
+external seed=41 45/80 elapsed=4.6s ETA~3.6s val=0.836
+external seed=41 50/80 elapsed=4.7s ETA~2.8s val=0.805
+external seed=41 55/80 elapsed=4.8s ETA~2.2s val=0.776
+external seed=41 60/80 elapsed=4.9s ETA~1.6s val=0.753
+external seed=41 65/80 elapsed=5.0s ETA~1.2s val=0.727
+external seed=41 70/80 elapsed=5.1s ETA~0.7s val=0.701
+external seed=41 75/80 elapsed=5.2s ETA~0.3s val=0.685
+external seed=41 80/80 elapsed=5.4s ETA~0.0s val=0.663

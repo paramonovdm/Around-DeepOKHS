@@ -1,0 +1,6 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+DiscreteSpectrumExample Deep 2.81030159291931e-26 reference 4.6743999999999996e-07 reference/ours 1.6633090241194666e+19
+Pendulum Deep 2.2024712945881465e-08 reference 2.8859e-05 reference/ours 1310.3008457323172
+FluidFlowOnAttractor Deep 6.42285501059413e-09 reference 2.3113999999999996e-06 reference/ours 359.87111591145657
+FluidFlowBox Deep 3.9823760967565775e-07 reference 9.3035e-06 reference/ours 23.361681001393062

@@ -32,10 +32,10 @@ def raw_features(x, model, spec):
     return np.concatenate((polys,encoded),axis=-1)
 
 
-def predict(spec, model, x, t, p):
+def predict(spec, model, x, t, p, q=Q):
     initial = raw_features(x[:,0],model,spec) @ spec['basis']
     with np.errstate(over='ignore',invalid='ignore',under='ignore'):
-        pred = forecast(spec['matrix'],spec['readout'],initial,x[:,p],t,p,Q)
+        pred = forecast(spec['matrix'],spec['readout'],initial,x[:,p],t,p,q)
     if not np.isfinite(pred).all():
         raise ArithmeticError('nonfinite forecast')
     return pred
@@ -104,7 +104,7 @@ def search(d,degree, *, polynomial_only=False, collect=None, svd_rtol=1e-7):
                              label=f'd{degree}-r{rank}-reg{ridge}')
             try:
                 with np.errstate(over='ignore',invalid='ignore'):
-                    score = mse(predict(candidate,model,d['val'],d['t'],d['p']),d['val'],d['p'])
+                    score = mse(predict(candidate,model,d['val'],d['t'],d['p'],d.get('q',Q)),d['val'],d['p'])
             except (ArithmeticError,np.linalg.LinAlgError,ValueError):
                 score = float('inf')
             records.append((candidate['label'],score))

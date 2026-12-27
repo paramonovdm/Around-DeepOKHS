@@ -1,0 +1,26 @@
+external seed=67 1/80 elapsed=0.0s ETA~2.9s val=0.0318
+external seed=67 5/80 elapsed=0.2s ETA~2.8s val=0.0255
+external seed=67 10/80 elapsed=0.3s ETA~2.0s val=0.0292
+external seed=67 15/80 elapsed=0.4s ETA~1.6s val=0.0247
+external seed=67 20/80 elapsed=0.5s ETA~1.4s val=0.0171
+external seed=67 25/80 elapsed=0.5s ETA~1.2s val=0.0342
+external seed=67 30/80 elapsed=0.6s ETA~1.0s val=0.0624
+external seed=67 35/80 elapsed=0.7s ETA~0.9s val=0.0208
+external seed=67 40/80 elapsed=0.7s ETA~0.7s val=0.0271
+external seed=67 45/80 elapsed=0.8s ETA~0.6s val=0.0204
+external seed=67 50/80 elapsed=0.9s ETA~0.5s val=0.0349
+external seed=67 55/80 elapsed=1.0s ETA~0.4s val=0.0432
+external seed=67 60/80 elapsed=1.1s ETA~0.4s val=0.0409
+external seed=67 65/80 elapsed=1.1s ETA~0.3s val=0.0294
+external seed=67 70/80 elapsed=1.2s ETA~0.2s val=0.0333
+external seed=67 75/80 elapsed=1.3s ETA~0.1s val=0.0351
+external seed=67 80/80 elapsed=1.4s ETA~0.0s val=0.0326
+dictionary 1/6 ETA~0.1s best=original val=0.017052
+dictionary 2/6 ETA~0.2s best=original val=0.017052
+dictionary 3/6 ETA~0.2s best=d2-r11-reg1e-10 val=0.0040177
+dictionary 4/6 ETA~0.1s best=d3-r10-reg1e-10 val=0.0039514
+dictionary 5/6 ETA~0.1s best=d4-r16-reg1e-06 val=0.0014817
+dictionary 6/6 ETA~0.0s best=d5-r24-reg0.001 val=0.0013165
+joint 0/80 elapsed=0.0s ETA~... val=0.00078767
+joint 5/80 elapsed=0.4s ETA~6.4s val=0.00074366
+Numerical stop, restoring best finite validation checkpoint: Nonfinite training objective

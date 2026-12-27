@@ -1,0 +1,43 @@
+external seed=41 1/80 elapsed=0.1s ETA~5.5s val=2.25
+external seed=41 5/80 elapsed=0.3s ETA~3.8s val=2.6
+external seed=41 10/80 elapsed=0.4s ETA~2.7s val=2.52
+external seed=41 15/80 elapsed=0.5s ETA~2.0s val=2.73
+external seed=41 20/80 elapsed=0.6s ETA~1.7s val=2.52
+external seed=41 25/80 elapsed=0.6s ETA~1.4s val=2.59
+external seed=41 30/80 elapsed=0.7s ETA~1.1s val=3.1
+external seed=41 35/80 elapsed=0.8s ETA~1.1s val=3.63
+external seed=41 40/80 elapsed=0.9s ETA~0.9s val=3.35
+external seed=41 45/80 elapsed=1.1s ETA~0.8s val=3.18
+external seed=41 50/80 elapsed=1.1s ETA~0.7s val=3.23
+external seed=41 55/80 elapsed=1.2s ETA~0.5s val=3.29
+external seed=41 60/80 elapsed=1.3s ETA~0.4s val=3.27
+external seed=41 65/80 elapsed=1.3s ETA~0.3s val=3.34
+external seed=41 70/80 elapsed=1.4s ETA~0.2s val=3.45
+external seed=41 75/80 elapsed=1.4s ETA~0.1s val=3.59
+external seed=41 80/80 elapsed=1.5s ETA~0.0s val=3.36
+dictionary 1/6 ETA~0.1s best=d0-r3-reg0.001 val=2.2478
+dictionary 2/6 ETA~0.1s best=d1-r6-reg1e-10 val=2.1978
+dictionary 3/6 ETA~0.1s best=d1-r6-reg1e-10 val=2.1978
+dictionary 4/6 ETA~0.1s best=d3-r22-reg1e-10 val=1.5011
+dictionary 5/6 ETA~0.1s best=d4-r28-reg1e-10 val=0.83969
+dictionary 6/6 ETA~0.0s best=d4-r28-reg1e-10 val=0.83969
+joint 0/80 elapsed=0.0s ETA~... val=0.83969
+joint 5/80 elapsed=0.3s ETA~4.0s val=0.7124
+joint 10/80 elapsed=0.5s ETA~3.5s val=0.74248
+joint 15/80 elapsed=0.8s ETA~3.4s val=0.81389
+joint 20/80 elapsed=1.1s ETA~3.2s val=0.86532
+joint 25/80 elapsed=1.3s ETA~2.9s val=0.92749
+joint 30/80 elapsed=1.6s ETA~2.6s val=0.89958
+Traceback (most recent call last):
+  File "/tmp/bench-run-LlvaFHTy/src/bench_fit.py", line 115, in fit
+    results['recursive'] = invert(forecast(m,obs,h,True)[0],case,mu,scale,basis)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bench-run-LlvaFHTy/src/bench_fit.py", line 86, in forecast
+    y = m.predict(x)
+        ^^^^^^^^^^^^
+  File "/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bench-run-LlvaFHTy/src/deep_okhs.py", line 52, in predict
+    raise ArithmeticError('Non-finite forecast')
+ArithmeticError: Non-finite forecast

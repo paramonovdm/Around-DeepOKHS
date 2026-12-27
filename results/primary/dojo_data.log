@@ -1,0 +1,11 @@
+/tmp/main-okhs-PviW9pTi/dojo_deps/dynadojo/systems/lds.py:14: SyntaxWarning: invalid escape sequence '\d'
+  """
+lds 41
+lds 53
+lds 67
+lv 41
+lv 53
+lv 67
+lorenz 41
+lorenz 53
+lorenz 67

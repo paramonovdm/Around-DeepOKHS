@@ -1,0 +1,25 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/numpy/polynomial/chebyshev.py:1455: RuntimeWarning: overflow encountered in multiply
+  v[i] = v[i - 1] * x2 - v[i - 2]
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:83: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/numpy/polynomial/chebyshev.py:1455: RuntimeWarning: invalid value encountered in subtract
+  v[i] = v[i - 1] * x2 - v[i - 2]
+CellularNeuralNetwork 53 180
+CellularNeuralNetwork 41 180
+SprottC 67 150
+SprottC 53 180
+SprottC 41 180
+BelousovZhabotinsky 67 180
+BelousovZhabotinsky 53 180
+MooreSpiegel 67 180
+Laser 67 180
+Laser 53 180
+Laser 41 180
+QiChen 67 180
+QiChen 53 180
+QiChen 41 180
+HindmarshRose 67 180
+HindmarshRose 53 180
+HindmarshRose 41 180

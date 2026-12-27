@@ -1,0 +1,40 @@
+external seed=67 1/80 elapsed=0.1s ETA~5.1s val=1.16
+external seed=67 5/80 elapsed=0.3s ETA~4.4s val=0.848
+external seed=67 10/80 elapsed=0.6s ETA~4.0s val=0.909
+external seed=67 15/80 elapsed=0.8s ETA~3.6s val=0.924
+external seed=67 20/80 elapsed=1.1s ETA~3.4s val=0.919
+external seed=67 25/80 elapsed=1.4s ETA~3.1s val=0.894
+external seed=67 30/80 elapsed=1.7s ETA~2.8s val=0.906
+external seed=67 35/80 elapsed=1.9s ETA~2.5s val=0.895
+external seed=67 40/80 elapsed=2.2s ETA~2.2s val=0.948
+external seed=67 45/80 elapsed=2.5s ETA~1.9s val=0.984
+external seed=67 50/80 elapsed=2.7s ETA~1.6s val=0.947
+external seed=67 55/80 elapsed=3.0s ETA~1.3s val=0.942
+external seed=67 60/80 elapsed=3.2s ETA~1.1s val=0.933
+external seed=67 65/80 elapsed=3.5s ETA~0.8s val=0.965
+external seed=67 70/80 elapsed=3.7s ETA~0.5s val=0.967
+external seed=67 75/80 elapsed=3.9s ETA~0.3s val=0.981
+external seed=67 80/80 elapsed=4.2s ETA~0.0s val=1.02
+dictionary 1/6 ETA~0.3s best=original val=0.84768
+dictionary 2/6 ETA~0.3s best=original val=0.84768
+dictionary 3/6 ETA~0.3s best=original val=0.84768
+dictionary 4/6 ETA~0.2s best=original val=0.84768
+dictionary 5/6 ETA~0.1s best=original val=0.84768
+dictionary 6/6 ETA~0.0s best=original val=0.84768
+joint 0/80 elapsed=0.0s ETA~... val=0.74645
+joint 5/80 elapsed=0.3s ETA~4.0s val=0.74606
+joint 10/80 elapsed=0.5s ETA~3.6s val=0.74512
+joint 15/80 elapsed=0.8s ETA~3.3s val=0.74436
+joint 20/80 elapsed=1.0s ETA~3.0s val=0.74449
+joint 25/80 elapsed=1.3s ETA~2.8s val=0.74506
+joint 30/80 elapsed=1.5s ETA~2.5s val=0.74335
+joint 35/80 elapsed=1.8s ETA~2.3s val=0.74325
+joint 40/80 elapsed=2.1s ETA~2.1s val=0.74344
+joint 45/80 elapsed=2.3s ETA~1.8s val=0.74292
+joint 50/80 elapsed=2.6s ETA~1.6s val=0.74174
+joint 55/80 elapsed=2.9s ETA~1.3s val=0.74152
+joint 60/80 elapsed=3.2s ETA~1.1s val=0.74054
+joint 65/80 elapsed=3.4s ETA~0.8s val=0.74097
+joint 70/80 elapsed=3.6s ETA~0.5s val=0.74152
+joint 75/80 elapsed=3.9s ETA~0.3s val=0.74219
+joint 80/80 elapsed=4.2s ETA~0.0s val=0.74216

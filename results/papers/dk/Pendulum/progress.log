@@ -1,0 +1,17 @@
+Pendulum seed=41 1/80 elapsed=6.9s ETA~544.2s val=0.0167
+Pendulum seed=41 5/80 elapsed=23.5s ETA~352.5s val=0.00204
+Pendulum seed=41 10/80 elapsed=43.4s ETA~304.1s val=0.00117
+Pendulum seed=41 15/80 elapsed=62.2s ETA~269.6s val=0.00103
+Pendulum seed=41 20/80 elapsed=81.5s ETA~244.4s val=0.000738
+Pendulum seed=41 25/80 elapsed=104.7s ETA~230.3s val=0.00037
+Pendulum seed=41 30/80 elapsed=126.1s ETA~210.1s val=0.000219
+Pendulum seed=41 35/80 elapsed=144.8s ETA~186.2s val=0.000514
+Pendulum seed=41 40/80 elapsed=164.6s ETA~164.6s val=0.000323
+Pendulum seed=41 45/80 elapsed=185.3s ETA~144.2s val=0.000151
+Pendulum seed=41 50/80 elapsed=207.7s ETA~124.6s val=0.000258
+Pendulum seed=41 55/80 elapsed=227.1s ETA~103.2s val=0.000212
+Pendulum seed=41 60/80 elapsed=247.2s ETA~82.4s val=9.99e-05
+Pendulum seed=41 65/80 elapsed=264.9s ETA~61.1s val=0.000625
+Pendulum seed=41 70/80 elapsed=282.6s ETA~40.4s val=0.000103
+Pendulum seed=41 75/80 elapsed=300.4s ETA~20.0s val=0.000135
+Pendulum seed=41 80/80 elapsed=318.3s ETA~0.0s val=0.000275

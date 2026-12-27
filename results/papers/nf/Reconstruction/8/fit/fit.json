@@ -1,0 +1,9 @@
+{
+  "encoder_epoch": 45,
+  "dictionary": "d5-r6-reg1e-10",
+  "rank": 6,
+  "joint_step": 45,
+  "stopped": null,
+  "validation_mse": 2.392920607941791e-08,
+  "seconds": 7.524916385009419
+}

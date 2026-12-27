@@ -1,0 +1,23 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+1/21 linear-41.pt max_abs_difference=0
+2/21 linear-53.pt max_abs_difference=0
+3/21 linear-67.pt max_abs_difference=0
+4/21 logistic-41.pt max_abs_difference=0
+5/21 logistic-53.pt max_abs_difference=0
+6/21 logistic-67.pt max_abs_difference=0
+7/21 quadratic-41.pt max_abs_difference=0
+8/21 quadratic-53.pt max_abs_difference=0
+9/21 quadratic-67.pt max_abs_difference=0
+10/21 lotka-41.pt max_abs_difference=0
+11/21 lotka-53.pt max_abs_difference=0
+12/21 lotka-67.pt max_abs_difference=0
+13/21 pendulum-41.pt max_abs_difference=0
+14/21 pendulum-53.pt max_abs_difference=0
+15/21 pendulum-67.pt max_abs_difference=0
+16/21 van_der_pol-41.pt max_abs_difference=0
+17/21 van_der_pol-53.pt max_abs_difference=0
+18/21 van_der_pol-67.pt max_abs_difference=0
+19/21 stuart_landau-41.pt max_abs_difference=0
+20/21 stuart_landau-53.pt max_abs_difference=0
+21/21 stuart_landau-67.pt max_abs_difference=0

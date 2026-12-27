@@ -1,0 +1,14 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+test_deepkoopman_forecasts (test_papers.PaperTests.test_deepkoopman_forecasts) ... ok
+test_input_digests (test_papers.PaperTests.test_input_digests) ... ok
+test_l1_and_seeds (test_papers.PaperTests.test_l1_and_seeds) ... ok
+test_nf_scores (test_papers.PaperTests.test_nf_scores) ... ok
+test_reference_weights_and_epoch (test_papers.PaperTests.test_reference_weights_and_epoch) ... ok
+test_streamed_calibration (test_papers.PaperTests.test_streamed_calibration) ... ok
+test_streamed_gradients (test_papers.PaperTests.test_streamed_gradients) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.913s
+
+OK

@@ -1,0 +1,197 @@
+{
+  "fresh-linear-41": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 2.2388197246360295e-13
+  },
+  "fresh-linear-53": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 6.697108268690415e-14
+  },
+  "fresh-linear-67": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 5.963491905515687e-13
+  },
+  "fresh-logistic-41": {
+    "ridge": 1e-10,
+    "width_factor": 1.0,
+    "validation_nmse": 3.811290976889295e-09
+  },
+  "fresh-logistic-53": {
+    "ridge": 1e-10,
+    "width_factor": 1.0,
+    "validation_nmse": 4.88686772945111e-11
+  },
+  "fresh-logistic-67": {
+    "ridge": 1e-10,
+    "width_factor": 1.0,
+    "validation_nmse": 4.47999540317744e-08
+  },
+  "fresh-quadratic-41": {
+    "ridge": 1e-10,
+    "width_factor": 1.0,
+    "validation_nmse": 9.237980416295076e-09
+  },
+  "fresh-quadratic-53": {
+    "ridge": 1e-10,
+    "width_factor": 1.0,
+    "validation_nmse": 1.2969646568728183e-10
+  },
+  "fresh-quadratic-67": {
+    "ridge": 1e-10,
+    "width_factor": 1.0,
+    "validation_nmse": 8.25119568344292e-08
+  },
+  "fresh-lotka-41": {
+    "ridge": 1e-10,
+    "width_factor": 2.0,
+    "validation_nmse": 4.5089771965218176e-08
+  },
+  "fresh-lotka-53": {
+    "ridge": 1e-10,
+    "width_factor": 2.0,
+    "validation_nmse": 2.1046043073993145e-07
+  },
+  "fresh-lotka-67": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 4.186067932174678e-08
+  },
+  "fresh-pendulum-41": {
+    "ridge": 1e-10,
+    "width_factor": 2.0,
+    "validation_nmse": 2.237626247895215e-07
+  },
+  "fresh-pendulum-53": {
+    "ridge": 1e-10,
+    "width_factor": 1.0,
+    "validation_nmse": 5.703603994525535e-07
+  },
+  "fresh-pendulum-67": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 3.889730519565504e-06
+  },
+  "fresh-van_der_pol-41": {
+    "ridge": 1e-06,
+    "width_factor": 0.5,
+    "validation_nmse": 0.0006481082953783296
+  },
+  "fresh-van_der_pol-53": {
+    "ridge": 1e-06,
+    "width_factor": 0.5,
+    "validation_nmse": 0.0015655607160817784
+  },
+  "fresh-van_der_pol-67": {
+    "ridge": 0.0001,
+    "width_factor": 0.5,
+    "validation_nmse": 0.012275431855302667
+  },
+  "fresh-stuart_landau-41": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 7.863616355593755e-07
+  },
+  "fresh-stuart_landau-53": {
+    "ridge": 1e-08,
+    "width_factor": 4.0,
+    "validation_nmse": 8.596465145940245e-06
+  },
+  "fresh-stuart_landau-67": {
+    "ridge": 1e-06,
+    "width_factor": 4.0,
+    "validation_nmse": 0.0005273865981821666
+  },
+  "single-spring-41": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 7.385892072046629e-11
+  },
+  "single-spring-53": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 7.385892072046629e-11
+  },
+  "single-spring-67": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 7.385892072046629e-11
+  },
+  "single-pendulum-41": {
+    "ridge": 0.0001,
+    "width_factor": 0.5,
+    "validation_nmse": 0.01144242120464063
+  },
+  "single-pendulum-53": {
+    "ridge": 0.0001,
+    "width_factor": 0.5,
+    "validation_nmse": 0.01144242120464063
+  },
+  "single-pendulum-67": {
+    "ridge": 0.0001,
+    "width_factor": 0.5,
+    "validation_nmse": 0.01144242120464063
+  },
+  "single-double-41": {
+    "ridge": 1e-06,
+    "width_factor": 4.0,
+    "validation_nmse": 0.3104269304783205
+  },
+  "single-double-53": {
+    "ridge": 1e-06,
+    "width_factor": 4.0,
+    "validation_nmse": 0.3104269304783205
+  },
+  "single-double-67": {
+    "ridge": 1e-06,
+    "width_factor": 4.0,
+    "validation_nmse": 0.3104269304783205
+  },
+  "single-lds_256-41": {
+    "ridge": 1e-10,
+    "width_factor": 2.0,
+    "validation_nmse": 1.157348790905587e-10
+  },
+  "single-lds_256-53": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 1.4461110989328337e-10
+  },
+  "single-lds_256-67": {
+    "ridge": 1e-10,
+    "width_factor": 4.0,
+    "validation_nmse": 3.316772384783468e-10
+  },
+  "single-lorenz_256-41": {
+    "ridge": 0.01,
+    "width_factor": 0.25,
+    "validation_nmse": 0.056433069752797445
+  },
+  "single-lorenz_256-53": {
+    "ridge": 0.01,
+    "width_factor": 0.25,
+    "validation_nmse": 0.07185330310390618
+  },
+  "single-lorenz_256-67": {
+    "ridge": 0.01,
+    "width_factor": 0.25,
+    "validation_nmse": 0.4816468105451057
+  },
+  "single-lv_256-41": {
+    "ridge": 1e-10,
+    "width_factor": 0.25,
+    "validation_nmse": 6.572815258261033e-20
+  },
+  "single-lv_256-53": {
+    "ridge": 1e-10,
+    "width_factor": 0.25,
+    "validation_nmse": 1.3062719753539562e-20
+  },
+  "single-lv_256-67": {
+    "ridge": 1e-10,
+    "width_factor": 1.0,
+    "validation_nmse": 5.578300670968453e-19
+  }
+}

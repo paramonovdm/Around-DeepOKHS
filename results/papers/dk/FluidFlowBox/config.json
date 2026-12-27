@@ -1,0 +1,25 @@
+{
+  "device": "cpu",
+  "latent": 6,
+  "width": 24,
+  "lr": 0.002,
+  "ends": 16,
+  "order": 12,
+  "report": 5,
+  "refit_w": false,
+  "batch": 16,
+  "epochs": 80,
+  "q": 1.0,
+  "train": [
+    20000,
+    101,
+    3
+  ],
+  "val": [
+    5000,
+    101,
+    3
+  ],
+  "known": 1,
+  "seed": 41
+}

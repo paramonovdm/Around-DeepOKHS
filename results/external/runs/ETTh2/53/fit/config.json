@@ -1,0 +1,18 @@
+{
+  "q": 1.0,
+  "seed": 53,
+  "epochs": 80,
+  "steps": 80,
+  "degree": 5,
+  "known": 96,
+  "train": [
+    32,
+    126,
+    6
+  ],
+  "validation": [
+    12,
+    126,
+    6
+  ]
+}

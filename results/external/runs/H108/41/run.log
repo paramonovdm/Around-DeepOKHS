@@ -1,0 +1,40 @@
+external seed=41 1/80 elapsed=0.0s ETA~1.9s val=2.76
+external seed=41 5/80 elapsed=0.1s ETA~1.3s val=2.71
+external seed=41 10/80 elapsed=0.2s ETA~1.2s val=2.64
+external seed=41 15/80 elapsed=0.2s ETA~1.0s val=2.64
+external seed=41 20/80 elapsed=0.3s ETA~0.9s val=2.73
+external seed=41 25/80 elapsed=0.4s ETA~0.8s val=2.84
+external seed=41 30/80 elapsed=0.4s ETA~0.7s val=2.86
+external seed=41 35/80 elapsed=0.5s ETA~0.7s val=2.92
+external seed=41 40/80 elapsed=0.6s ETA~0.6s val=2.98
+external seed=41 45/80 elapsed=0.7s ETA~0.5s val=2.89
+external seed=41 50/80 elapsed=0.8s ETA~0.5s val=2.9
+external seed=41 55/80 elapsed=0.9s ETA~0.4s val=2.9
+external seed=41 60/80 elapsed=0.9s ETA~0.3s val=2.87
+external seed=41 65/80 elapsed=1.0s ETA~0.2s val=2.85
+external seed=41 70/80 elapsed=1.1s ETA~0.2s val=2.88
+external seed=41 75/80 elapsed=1.2s ETA~0.1s val=2.8
+external seed=41 80/80 elapsed=1.3s ETA~0.0s val=2.81
+dictionary 1/6 ETA~0.2s best=d0-r6-reg1e-10 val=0.56546
+dictionary 2/6 ETA~0.2s best=d0-r6-reg1e-10 val=0.56546
+dictionary 3/6 ETA~0.2s best=d0-r6-reg1e-10 val=0.56546
+dictionary 4/6 ETA~0.2s best=d0-r6-reg1e-10 val=0.56546
+dictionary 5/6 ETA~0.1s best=d0-r6-reg1e-10 val=0.56546
+dictionary 6/6 ETA~0.0s best=d0-r6-reg1e-10 val=0.56546
+joint 0/80 elapsed=0.0s ETA~... val=0.34009
+joint 5/80 elapsed=0.1s ETA~1.8s val=0.29497
+joint 10/80 elapsed=0.2s ETA~1.6s val=0.26453
+joint 15/80 elapsed=0.3s ETA~1.4s val=0.27257
+joint 20/80 elapsed=0.5s ETA~1.4s val=0.27129
+joint 25/80 elapsed=0.6s ETA~1.3s val=0.26556
+joint 30/80 elapsed=0.7s ETA~1.1s val=0.25088
+joint 35/80 elapsed=0.8s ETA~1.0s val=0.23553
+joint 40/80 elapsed=0.9s ETA~0.9s val=0.2171
+joint 45/80 elapsed=1.0s ETA~0.8s val=0.18798
+joint 50/80 elapsed=1.1s ETA~0.7s val=0.17968
+joint 55/80 elapsed=1.2s ETA~0.5s val=0.17449
+joint 60/80 elapsed=1.3s ETA~0.4s val=0.1687
+joint 65/80 elapsed=1.4s ETA~0.3s val=0.17082
+joint 70/80 elapsed=1.6s ETA~0.2s val=0.16791
+joint 75/80 elapsed=1.9s ETA~0.1s val=0.16643
+joint 80/80 elapsed=2.2s ETA~0.0s val=0.16759

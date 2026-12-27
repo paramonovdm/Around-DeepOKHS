@@ -57,7 +57,7 @@ def dictionaries(d):
 def refine(d,spec):
     """Same alternating B,C estimates and validation stopping as refine_modes.run."""
     x,valid,t,p,net = (d[k] for k in ('x','val','t','p','model'))
-    steps = evolution(spec['matrix'],t)
+    steps = evolution(spec['matrix'],t,d.get('q',Q))
     z = initial(spec,net,x)
     c = spec['readout']
     b = np.eye(len(c))
@@ -77,7 +77,7 @@ def refine(d,spec):
             if loss<score:
                 best = dict(readout=c,initial_map=b,anchor=anchor)
                 score = loss
-        stalls = stalls+1 if 1-score/prior<.01 else 0
+        stalls = stalls+1 if prior==0 or 1-score/prior<.01 else 0
         if stalls>=5:
             return best,trace
     raise ArithmeticError('Calibration has not plateaued')

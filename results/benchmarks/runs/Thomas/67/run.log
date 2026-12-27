@@ -1,0 +1,29 @@
+external seed=67 1/80 elapsed=0.1s ETA~5.5s val=1.16
+external seed=67 5/80 elapsed=0.2s ETA~3.7s val=0.89
+external seed=67 10/80 elapsed=0.5s ETA~3.3s val=3.23
+external seed=67 15/80 elapsed=0.7s ETA~3.0s val=2.15
+external seed=67 20/80 elapsed=0.9s ETA~2.7s val=1.67
+external seed=67 25/80 elapsed=1.1s ETA~2.5s val=2.85
+external seed=67 30/80 elapsed=1.3s ETA~2.2s val=2.77
+external seed=67 35/80 elapsed=1.6s ETA~2.0s val=2.71
+external seed=67 40/80 elapsed=1.8s ETA~1.8s val=3.05
+external seed=67 45/80 elapsed=2.0s ETA~1.6s val=2.74
+external seed=67 50/80 elapsed=2.2s ETA~1.3s val=2.47
+external seed=67 55/80 elapsed=2.4s ETA~1.1s val=2.92
+external seed=67 60/80 elapsed=2.7s ETA~0.9s val=3.37
+external seed=67 65/80 elapsed=2.9s ETA~0.7s val=4.9
+external seed=67 70/80 elapsed=3.1s ETA~0.4s val=8.19
+external seed=67 75/80 elapsed=3.3s ETA~0.2s val=6.7
+external seed=67 80/80 elapsed=3.5s ETA~0.0s val=5
+dictionary 1/6 ETA~0.2s best=original val=0.88993
+dictionary 2/6 ETA~0.2s best=original val=0.88993
+dictionary 3/6 ETA~0.2s best=original val=0.88993
+dictionary 4/6 ETA~0.2s best=original val=0.88993
+dictionary 5/6 ETA~0.1s best=original val=0.88993
+dictionary 6/6 ETA~0.0s best=original val=0.88993
+joint 0/80 elapsed=0.0s ETA~... val=0.70612
+joint 5/80 elapsed=0.1s ETA~1.6s val=0.71451
+joint 10/80 elapsed=0.2s ETA~1.4s val=0.71114
+joint 15/80 elapsed=0.3s ETA~1.3s val=0.73947
+joint 20/80 elapsed=0.4s ETA~1.1s val=0.81385
+joint 25/80 elapsed=0.5s ETA~1.1s val=0.76448

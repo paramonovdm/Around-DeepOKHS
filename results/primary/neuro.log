@@ -1,0 +1,32 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+1/30 (4, PosixPath('neurobench/examples/mackey_glass')) elapsed 37.9s ETA 1100.1s
+2/30 (5, PosixPath('neurobench/examples/mackey_glass')) elapsed 37.9s ETA 531.3s
+3/30 (2, PosixPath('neurobench/examples/mackey_glass')) elapsed 38.3s ETA 344.8s
+4/30 (3, PosixPath('neurobench/examples/mackey_glass')) elapsed 38.6s ETA 251.1s
+5/30 (9, PosixPath('neurobench/examples/mackey_glass')) elapsed 81.4s ETA 407.1s
+6/30 (1, PosixPath('neurobench/examples/mackey_glass')) elapsed 82.5s ETA 329.9s
+7/30 (6, PosixPath('neurobench/examples/mackey_glass')) elapsed 82.8s ETA 272.1s
+8/30 (8, PosixPath('neurobench/examples/mackey_glass')) elapsed 83.0s ETA 228.3s
+9/30 (0, PosixPath('neurobench/examples/mackey_glass')) elapsed 98.6s ETA 230.2s
+10/30 (7, PosixPath('neurobench/examples/mackey_glass')) elapsed 101.9s ETA 203.8s
+11/30 (13, PosixPath('neurobench/examples/mackey_glass')) elapsed 122.4s ETA 211.4s
+12/30 (12, PosixPath('neurobench/examples/mackey_glass')) elapsed 125.1s ETA 187.7s
+13/30 (10, PosixPath('neurobench/examples/mackey_glass')) elapsed 128.1s ETA 167.5s
+14/30 (11, PosixPath('neurobench/examples/mackey_glass')) elapsed 135.8s ETA 155.2s
+15/30 (14, PosixPath('neurobench/examples/mackey_glass')) elapsed 139.6s ETA 139.6s
+16/30 (15, PosixPath('neurobench/examples/mackey_glass')) elapsed 164.9s ETA 144.3s
+17/30 (17, PosixPath('neurobench/examples/mackey_glass')) elapsed 166.5s ETA 127.4s
+18/30 (19, PosixPath('neurobench/examples/mackey_glass')) elapsed 177.5s ETA 118.3s
+19/30 (20, PosixPath('neurobench/examples/mackey_glass')) elapsed 180.4s ETA 104.5s
+20/30 (18, PosixPath('neurobench/examples/mackey_glass')) elapsed 201.5s ETA 100.7s
+21/30 (22, PosixPath('neurobench/examples/mackey_glass')) elapsed 205.4s ETA 88.0s
+22/30 (21, PosixPath('neurobench/examples/mackey_glass')) elapsed 206.5s ETA 75.1s
+23/30 (16, PosixPath('neurobench/examples/mackey_glass')) elapsed 213.6s ETA 65.0s
+24/30 (24, PosixPath('neurobench/examples/mackey_glass')) elapsed 220.0s ETA 55.0s
+25/30 (23, PosixPath('neurobench/examples/mackey_glass')) elapsed 228.9s ETA 45.8s
+26/30 (25, PosixPath('neurobench/examples/mackey_glass')) elapsed 240.0s ETA 36.9s
+27/30 (27, PosixPath('neurobench/examples/mackey_glass')) elapsed 244.6s ETA 27.2s
+28/30 (26, PosixPath('neurobench/examples/mackey_glass')) elapsed 252.5s ETA 18.0s
+29/30 (29, PosixPath('neurobench/examples/mackey_glass')) elapsed 256.5s ETA 8.8s
+30/30 (28, PosixPath('neurobench/examples/mackey_glass')) elapsed 263.8s ETA 0.0s

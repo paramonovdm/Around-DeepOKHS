@@ -1,0 +1,40 @@
+external seed=41 1/80 elapsed=0.0s ETA~1.6s val=0.618
+external seed=41 5/80 elapsed=0.1s ETA~1.3s val=0.967
+external seed=41 10/80 elapsed=0.2s ETA~1.1s val=1.02
+external seed=41 15/80 elapsed=0.2s ETA~1.0s val=1.01
+external seed=41 20/80 elapsed=0.3s ETA~0.8s val=3.19
+external seed=41 25/80 elapsed=0.4s ETA~1.0s val=1.21
+external seed=41 30/80 elapsed=0.5s ETA~0.8s val=1.18
+external seed=41 35/80 elapsed=0.6s ETA~0.7s val=1.25
+external seed=41 40/80 elapsed=0.6s ETA~0.6s val=1.28
+external seed=41 45/80 elapsed=0.7s ETA~0.6s val=1.28
+external seed=41 50/80 elapsed=0.8s ETA~0.5s val=1.31
+external seed=41 55/80 elapsed=0.9s ETA~0.4s val=1.28
+external seed=41 60/80 elapsed=0.9s ETA~0.3s val=1.28
+external seed=41 65/80 elapsed=1.0s ETA~0.2s val=1.28
+external seed=41 70/80 elapsed=1.1s ETA~0.2s val=1.27
+external seed=41 75/80 elapsed=1.1s ETA~0.1s val=1.25
+external seed=41 80/80 elapsed=1.2s ETA~0.0s val=1.25
+dictionary 1/6 ETA~0.1s best=original val=0.61838
+dictionary 2/6 ETA~0.2s best=original val=0.61838
+dictionary 3/6 ETA~0.2s best=original val=0.61838
+dictionary 4/6 ETA~0.2s best=original val=0.61838
+dictionary 5/6 ETA~0.1s best=original val=0.61838
+dictionary 6/6 ETA~0.0s best=original val=0.61838
+joint 0/80 elapsed=0.0s ETA~... val=0.61838
+joint 5/80 elapsed=0.1s ETA~1.5s val=0.6065
+joint 10/80 elapsed=0.4s ETA~2.6s val=0.59392
+joint 15/80 elapsed=0.7s ETA~3.1s val=0.58561
+joint 20/80 elapsed=1.0s ETA~3.1s val=0.57718
+joint 25/80 elapsed=1.2s ETA~2.7s val=0.56348
+joint 30/80 elapsed=1.3s ETA~2.2s val=0.55662
+joint 35/80 elapsed=1.4s ETA~1.8s val=0.54965
+joint 40/80 elapsed=1.6s ETA~1.6s val=0.54396
+joint 45/80 elapsed=1.7s ETA~1.3s val=0.54523
+joint 50/80 elapsed=1.8s ETA~1.1s val=0.54449
+joint 55/80 elapsed=1.9s ETA~0.9s val=0.54339
+joint 60/80 elapsed=2.0s ETA~0.7s val=0.53841
+joint 65/80 elapsed=2.1s ETA~0.5s val=0.54019
+joint 70/80 elapsed=2.2s ETA~0.3s val=0.53958
+joint 75/80 elapsed=2.3s ETA~0.2s val=0.53957
+joint 80/80 elapsed=2.4s ETA~0.0s val=0.5403

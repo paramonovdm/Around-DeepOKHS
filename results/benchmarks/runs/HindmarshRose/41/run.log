@@ -1,0 +1,48 @@
+external seed=41 1/80 elapsed=0.1s ETA~4.8s val=0.064
+external seed=41 5/80 elapsed=0.1s ETA~1.7s val=0.0822
+external seed=41 10/80 elapsed=0.2s ETA~1.3s val=0.0675
+external seed=41 15/80 elapsed=0.3s ETA~1.1s val=0.0594
+external seed=41 20/80 elapsed=0.3s ETA~1.0s val=0.104
+external seed=41 25/80 elapsed=0.4s ETA~0.8s val=0.105
+external seed=41 30/80 elapsed=0.4s ETA~0.7s val=0.0703
+external seed=41 35/80 elapsed=0.5s ETA~0.7s val=0.1
+external seed=41 40/80 elapsed=0.6s ETA~0.6s val=0.0788
+external seed=41 45/80 elapsed=0.7s ETA~0.5s val=0.107
+external seed=41 50/80 elapsed=0.7s ETA~0.4s val=0.145
+external seed=41 55/80 elapsed=0.8s ETA~0.4s val=0.212
+external seed=41 60/80 elapsed=0.8s ETA~0.3s val=0.0773
+external seed=41 65/80 elapsed=0.9s ETA~0.2s val=0.0996
+external seed=41 70/80 elapsed=1.1s ETA~0.2s val=0.108
+external seed=41 75/80 elapsed=1.2s ETA~0.1s val=0.121
+external seed=41 80/80 elapsed=1.3s ETA~0.0s val=0.098
+dictionary 1/6 ETA~0.1s best=original val=0.0594
+dictionary 2/6 ETA~0.2s best=original val=0.0594
+dictionary 3/6 ETA~0.2s best=original val=0.0594
+dictionary 4/6 ETA~0.1s best=original val=0.0594
+dictionary 5/6 ETA~0.1s best=d4-r28-reg0.001 val=0.037378
+dictionary 6/6 ETA~0.0s best=d4-r28-reg0.001 val=0.037378
+joint 0/80 elapsed=0.0s ETA~... val=0.037378
+joint 5/80 elapsed=0.3s ETA~4.3s val=0.0712
+joint 10/80 elapsed=0.5s ETA~3.6s val=0.082823
+joint 15/80 elapsed=0.7s ETA~3.2s val=0.079935
+joint 20/80 elapsed=1.0s ETA~3.0s val=0.071423
+joint 25/80 elapsed=1.2s ETA~2.7s val=0.061153
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/numpy/polynomial/chebyshev.py:1455: RuntimeWarning: overflow encountered in multiply
+  v[i] = v[i - 1] * x2 - v[i - 2]
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/numpy/polynomial/chebyshev.py:1455: RuntimeWarning: invalid value encountered in subtract
+  v[i] = v[i - 1] * x2 - v[i - 2]
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:83: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+Traceback (most recent call last):
+  File "/tmp/bench-run-LlvaFHTy/src/bench_fit.py", line 115, in fit
+    results['recursive'] = invert(forecast(m,obs,h,True)[0],case,mu,scale,basis)
+                                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bench-run-LlvaFHTy/src/bench_fit.py", line 86, in forecast
+    y = m.predict(x)
+        ^^^^^^^^^^^^
+  File "/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/bench-run-LlvaFHTy/src/deep_okhs.py", line 52, in predict
+    raise ArithmeticError('Non-finite forecast')
+ArithmeticError: Non-finite forecast

@@ -1,0 +1,20 @@
+/home/sold/unik/3kurs/.venv/lib/python3.12/site-packages/matplotlib/projections/__init__.py:63: UserWarning: Unable to import Axes3D. This may be due to multiple versions of Matplotlib being installed (e.g. as a system package and as a pip package). As a result, the 3D projection is not available.
+  warnings.warn("Unable to import Axes3D. This may be due to multiple versions of "
+external 1/18 ('spring', 41) elapsed 0.5s ETA 7.8s
+external 2/18 ('spring', 53) elapsed 1.0s ETA 7.9s
+external 3/18 ('spring', 67) elapsed 1.5s ETA 7.3s
+external 4/18 ('pendulum', 41) elapsed 1.9s ETA 6.6s
+external 5/18 ('pendulum', 53) elapsed 2.3s ETA 6.0s
+external 6/18 ('pendulum', 67) elapsed 2.7s ETA 5.5s
+external 7/18 ('double', 41) elapsed 3.4s ETA 5.4s
+external 8/18 ('double', 53) elapsed 4.1s ETA 5.1s
+external 9/18 ('double', 67) elapsed 4.8s ETA 4.8s
+external 10/18 ('lds_256', 41) elapsed 5.0s ETA 4.0s
+external 11/18 ('lds_256', 53) elapsed 5.3s ETA 3.4s
+external 12/18 ('lds_256', 67) elapsed 5.6s ETA 2.8s
+external 13/18 ('lorenz_256', 41) elapsed 6.0s ETA 2.3s
+external 14/18 ('lorenz_256', 53) elapsed 6.4s ETA 1.8s
+external 15/18 ('lorenz_256', 67) elapsed 6.8s ETA 1.4s
+external 16/18 ('lv_256', 41) elapsed 7.2s ETA 0.9s
+external 17/18 ('lv_256', 53) elapsed 7.5s ETA 0.4s
+external 18/18 ('lv_256', 67) elapsed 7.9s ETA 0.0s

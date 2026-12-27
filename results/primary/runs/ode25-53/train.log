@@ -1,0 +1,37 @@
+external seed=53 1/80 elapsed=0.0s ETA~0.7s val=0.0205
+external seed=53 5/80 elapsed=0.0s ETA~0.4s val=0.0115
+external seed=53 10/80 elapsed=0.1s ETA~0.4s val=0.00985
+external seed=53 15/80 elapsed=0.1s ETA~0.3s val=0.0148
+external seed=53 20/80 elapsed=0.1s ETA~0.3s val=0.0114
+external seed=53 25/80 elapsed=0.1s ETA~0.2s val=0.0106
+external seed=53 30/80 elapsed=0.1s ETA~0.2s val=0.00965
+external seed=53 35/80 elapsed=0.1s ETA~0.2s val=0.00819
+external seed=53 40/80 elapsed=0.2s ETA~0.2s val=0.0044
+external seed=53 45/80 elapsed=0.2s ETA~0.1s val=0.00673
+external seed=53 50/80 elapsed=0.2s ETA~0.1s val=0.00824
+external seed=53 55/80 elapsed=0.2s ETA~0.1s val=0.00425
+external seed=53 60/80 elapsed=0.3s ETA~0.1s val=0.00278
+external seed=53 65/80 elapsed=0.3s ETA~0.1s val=0.00223
+external seed=53 70/80 elapsed=0.3s ETA~0.0s val=0.00252
+external seed=53 75/80 elapsed=0.3s ETA~0.0s val=0.00357
+external seed=53 80/80 elapsed=0.3s ETA~0.0s val=0.00199
+dictionary 1/6 ETA~0.0s best=d0-r6-reg1e-06 val=0.0010077
+dictionary 2/6 ETA~0.1s best=d1-r9-reg1e-10 val=1.253e-10
+dictionary 3/6 ETA~0.1s best=d1-r9-reg1e-10 val=1.253e-10
+dictionary 4/6 ETA~0.0s best=d3-r16-reg1e-10 val=8.7751e-11
+dictionary 5/6 ETA~0.0s best=d3-r16-reg1e-10 val=8.7751e-11
+dictionary 6/6 ETA~0.0s best=d3-r16-reg1e-10 val=8.7751e-11
+joint 0/80 elapsed=0.0s ETA~... val=8.7751e-11
+joint 5/80 elapsed=0.1s ETA~1.2s val=7.9169e-11
+joint 10/80 elapsed=0.2s ETA~1.1s val=8.187e-11
+joint 15/80 elapsed=0.2s ETA~1.0s val=8.2047e-11
+joint 20/80 elapsed=0.3s ETA~1.0s val=8.1526e-11
+joint 25/80 elapsed=0.4s ETA~0.9s val=8.0023e-11
+joint 30/80 elapsed=0.5s ETA~0.8s val=7.7029e-11
+joint 35/80 elapsed=0.6s ETA~0.8s val=7.1285e-11
+joint 40/80 elapsed=0.7s ETA~0.7s val=7.0032e-11
+joint 45/80 elapsed=0.8s ETA~0.6s val=7.1031e-11
+joint 50/80 elapsed=0.8s ETA~0.5s val=7.8493e-11
+joint 55/80 elapsed=0.9s ETA~0.4s val=8.2044e-11
+joint 60/80 elapsed=1.0s ETA~0.3s val=8.1245e-11
+joint 65/80 elapsed=1.1s ETA~0.3s val=8.2401e-11

@@ -1,0 +1,17 @@
+FluidFlowOnAttractor seed=41 1/80 elapsed=10.4s ETA~823.3s val=0.00194
+FluidFlowOnAttractor seed=41 5/80 elapsed=35.3s ETA~529.7s val=0.00181
+FluidFlowOnAttractor seed=41 10/80 elapsed=64.9s ETA~454.4s val=0.00188
+FluidFlowOnAttractor seed=41 15/80 elapsed=103.9s ETA~450.2s val=0.00371
+FluidFlowOnAttractor seed=41 20/80 elapsed=134.4s ETA~403.2s val=0.0041
+FluidFlowOnAttractor seed=41 25/80 elapsed=163.8s ETA~360.3s val=0.00607
+FluidFlowOnAttractor seed=41 30/80 elapsed=193.5s ETA~322.6s val=0.0049
+FluidFlowOnAttractor seed=41 35/80 elapsed=223.4s ETA~287.2s val=0.00496
+FluidFlowOnAttractor seed=41 40/80 elapsed=254.2s ETA~254.2s val=0.00429
+FluidFlowOnAttractor seed=41 45/80 elapsed=281.0s ETA~218.6s val=0.00369
+FluidFlowOnAttractor seed=41 50/80 elapsed=307.7s ETA~184.6s val=0.00456
+FluidFlowOnAttractor seed=41 55/80 elapsed=335.1s ETA~152.3s val=0.00349
+FluidFlowOnAttractor seed=41 60/80 elapsed=363.8s ETA~121.3s val=0.00362
+FluidFlowOnAttractor seed=41 65/80 elapsed=392.6s ETA~90.6s val=0.00339
+FluidFlowOnAttractor seed=41 70/80 elapsed=420.9s ETA~60.1s val=0.00304
+FluidFlowOnAttractor seed=41 75/80 elapsed=447.2s ETA~29.8s val=0.00214
+FluidFlowOnAttractor seed=41 80/80 elapsed=473.6s ETA~0.0s val=0.00146
